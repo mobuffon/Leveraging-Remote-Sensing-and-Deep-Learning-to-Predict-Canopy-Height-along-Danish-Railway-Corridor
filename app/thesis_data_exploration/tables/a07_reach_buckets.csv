@@ -1,0 +1,13 @@
+line,bucket,n_cells,share_pct
+Vendsysselbanen,"[0, 0.2)",193,9.55
+Vendsysselbanen,"[0.2, 0.4)",1024,50.668
+Vendsysselbanen,"[0.4, 0.6)",296,14.646
+Vendsysselbanen,"[0.6, 0.8)",145,7.175
+Vendsysselbanen,"[0.8, 1.0)",115,5.69
+Vendsysselbanen,>= 1.0,248,12.271
+Østjyske Længdebane,"[0, 0.2)",584,12.932
+Østjyske Længdebane,"[0.2, 0.4)",2170,48.051
+Østjyske Længdebane,"[0.4, 0.6)",814,18.025
+Østjyske Længdebane,"[0.6, 0.8)",440,9.743
+Østjyske Længdebane,"[0.8, 1.0)",248,5.492
+Østjyske Længdebane,>= 1.0,260,5.757

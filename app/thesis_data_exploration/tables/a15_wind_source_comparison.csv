@@ -1,0 +1,5 @@
+product,provider,resolution_native,reference_height_m,period,k_range_n_jutland,validation_DK,license,in_use
+GWA3 (Global Wind Atlas v3),DTU Wind / World Bank ESMAP,~250 m,50,1986–2018 ERA5 downscaled,≈ 2.30–2.55 (modal ≈ 2.45),global product; not station-validated for DK,CC-BY-4.0,✓ (this thesis)
+NEWA (New European Wind Atlas),DTU Wind / consortium,3 km mesoscale + 50 m microscale,50,1989–2018,≈ 2.00–2.20 (typically lower than GWA3),validated against 291 European mast/lidar sites,CC-BY-4.0,candidate replacement (§11 B1)
+DMI long-term station Weibull,Danish Meteorological Institute,point,10,≥ 30 yr at climate stations,≈ 1.7–2.0 at coastal/inland N-Jutland stations,is the validation reference,open / on request,candidate (§11 B1)
+Mikkelsen 2007 calibration set,Mikkelsen 2007 thesis,point,25,1934–2005 storm history (Table 5.1),k ≈ 1.79–1.86 across Giesegaard/Ostrup stands,37 stands at Giesegaard + Ostrup,literature,calibration reference

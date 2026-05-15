@@ -1,0 +1,21 @@
+{
+  "checkpoint": "/Users/mobuffon/code/thesis/canopy-heightv2/models/canopy_height_checkpoints/run_20260417_073402/s2_only/heavy_unet.pt",
+  "gt_suffix": "10m",
+  "n_tiles": 200,
+  "results": [
+    {
+      "mask": "height_only",
+      "n_pixels": 547436,
+      "MAE": 4.770441055297852,
+      "RMSE": 6.230701923370361,
+      "ME": 2.8406405448913574
+    },
+    {
+      "mask": "height_ndvi",
+      "n_pixels": 524057,
+      "MAE": 4.877854347229004,
+      "RMSE": 6.32469367980957,
+      "ME": 3.009389638900757
+    }
+  ]
+}

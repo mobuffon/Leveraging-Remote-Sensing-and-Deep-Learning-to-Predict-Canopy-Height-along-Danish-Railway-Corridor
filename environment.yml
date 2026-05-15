@@ -1,0 +1,48 @@
+# environment.yml
+name: canopy-height
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - gdal
+  - rasterio
+  - geopandas
+  - xarray
+  - netcdf4
+  - folium
+  - matplotlib
+  - seaborn
+  - pandas
+  - scipy
+  - statsmodels
+  - scikit-image
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  - catboost
+  - pytorch
+  - torchvision
+  - jupyter
+  - laspy
+  - shapely
+  - pyproj
+  - streamlit
+  - pip
+  - pip:
+      - earthengine-api
+      - huggingface_hub
+      - terratorch
+      - pyarrow
+      - torchgeo
+      - streamlit-folium
+      - marimo
+      # satlaspretrain-models: install with conda PyTorch already in place — do NOT let pip
+      # upgrade torch (breaks conda env). After `conda env update`, run:
+      #   conda run -n canopy-height pip install satlaspretrain-models --no-deps
+      - altair          # dashboard charts
+      - lonboard         # dashboard map
+      - odc-stac         # sentinel.py STAC pulls
+      - pystac-client    # sentinel.py STAC pulls
+      - ijson              # v2 building masks: stream large GeoJSON without loading 65GB+
+      - cdsapi           # wind.py ERA5 download

@@ -1,0 +1,50 @@
+2026-04-26 18:53:47 INFO ======================================================================
+2026-04-26 18:53:47 INFO Starting Swin run: v2_swin_s2only_5m
+2026-04-26 18:53:47 INFO variant: s2_only  gt: 5m
+2026-04-26 18:53:47 INFO Device: cuda
+2026-04-26 18:53:47 INFO Discovering mosaic data: gt_suffix=5m  s2_gt_only=True
+2026-04-26 18:59:50 INFO Marimo-aligned S2-only: S2∩GT blocks/tiles, S2-native grid, split_seed=42, batch=4, patience=8
+2026-04-26 18:59:50 INFO Split: train 42 bl/664 tiles | val 9 bl/144 tiles | test 10 bl/160 tiles
+2026-04-26 18:59:52 INFO Channels: n_s2=9, n_aux=0, total=9
+2026-04-26 18:59:52 INFO Loading frozen Satlas Swin-B encoder ...
+2026-04-26 18:59:57 INFO Encoder frozen. Params: 87,943,136
+2026-04-26 18:59:58 INFO Trainable params: 12,528,545
+2026-04-26 18:59:58 INFO Training 40 epochs, patience=8, batch=4
+2026-04-26 19:12:45 INFO ep   1/40 | loss=2.4067 | val MAE=2.271 RMSE=5.575 | lr=1.00e-03 | no_improve 0/8 | 767s
+2026-04-26 19:25:05 INFO ep   2/40 | loss=2.4061 | val MAE=2.271 RMSE=5.575 | lr=9.98e-04 | no_improve 0/8 | 740s
+2026-04-26 19:37:21 INFO ep   3/40 | loss=2.4061 | val MAE=2.271 RMSE=5.575 | lr=9.94e-04 | no_improve 1/8 | 736s
+2026-04-26 19:49:43 INFO ep   4/40 | loss=2.4061 | val MAE=2.271 RMSE=5.575 | lr=9.86e-04 | no_improve 2/8 | 741s
+2026-04-26 20:02:06 INFO ep   5/40 | loss=2.4061 | val MAE=2.271 RMSE=5.575 | lr=9.76e-04 | no_improve 3/8 | 743s
+2026-04-26 20:12:09 INFO ======================================================================
+2026-04-26 20:12:09 INFO Starting Swin run: v2_swin_s2only_5m
+2026-04-26 20:12:09 INFO variant: s2_only  gt: 5m
+2026-04-26 20:12:09 INFO Device: cuda
+2026-04-26 20:12:09 INFO Discovering mosaic data: gt_suffix=5m  s2_gt_only=True
+2026-04-26 20:18:09 INFO Marimo-aligned S2-only: S2∩GT blocks/tiles, S2-native grid, split_seed=42, batch=4, patience=8
+2026-04-26 20:18:09 INFO Split: train 42 bl/664 tiles | val 9 bl/144 tiles | test 10 bl/160 tiles
+2026-04-26 20:18:11 INFO Channels: n_s2=9, n_aux=0, total=9
+2026-04-26 20:18:11 INFO Loading frozen Satlas Swin-B encoder ...
+2026-04-26 20:18:16 INFO Encoder frozen. Params: 87,943,136
+2026-04-26 20:18:17 INFO Notebook MosaicSwinCanopyModel (marimo 03_swin_canopy_height). Trainable (decoder only): 12,528,545
+2026-04-26 20:18:17 INFO Training 40 epochs, patience=8, batch=4
+2026-04-26 20:20:44 INFO ======================================================================
+2026-04-26 20:20:44 INFO Starting Swin run: v2_swin_s2only_5m
+2026-04-26 20:20:44 INFO variant: s2_only  gt: 5m
+2026-04-26 20:20:44 INFO Device: cuda
+2026-04-26 20:20:44 INFO Discovering mosaic data: gt_suffix=5m  s2_gt_only=True
+2026-04-26 20:20:55 INFO ======================================================================
+2026-04-26 20:20:55 INFO Starting Swin run: v2_swin_s2only_5m
+2026-04-26 20:20:55 INFO variant: s2_only  gt: 5m
+2026-04-26 20:20:55 INFO Device: cuda
+2026-04-26 20:20:55 INFO Discovering mosaic data: gt_suffix=5m  s2_gt_only=True
+2026-04-26 20:26:51 INFO Marimo-aligned S2-only: S2∩GT blocks/tiles, S2-native grid, split_seed=42, batch=4, patience=8
+2026-04-26 20:26:51 INFO Split: train 42 bl/664 tiles | val 9 bl/144 tiles | test 10 bl/160 tiles
+2026-04-26 20:26:51 INFO DataLoader: num_workers=16 prefetch=4 (510.6 GiB avail, auto unless --override-num-workers)
+2026-04-26 20:26:53 INFO Channels: n_s2=9, n_aux=0, total=9
+2026-04-26 20:26:53 INFO Loading frozen Satlas Swin-B encoder ...
+2026-04-26 20:26:59 INFO Encoder frozen. Params: 87,943,136
+2026-04-26 20:26:59 INFO Notebook MosaicSwinCanopyModel (marimo 03_swin_canopy_height). Trainable (decoder only): 12,528,545
+2026-04-26 20:26:59 INFO Training 40 epochs, patience=8, batch=4
+2026-04-26 20:30:26 INFO ep   1/40 | loss=2.3982 | val MAE=2.226 RMSE=5.428 | lr=1.00e-03 | no_improve 0/8 | 207s
+2026-04-26 20:32:23 INFO ep   2/40 | loss=2.3705 | val MAE=2.246 RMSE=5.514 | lr=9.98e-04 | no_improve 0/8 | 117s
+2026-04-26 20:34:21 INFO ep   3/40 | loss=2.3466 | val MAE=2.170 RMSE=5.146 | lr=9.94e-04 | no_improve 1/8 | 118s

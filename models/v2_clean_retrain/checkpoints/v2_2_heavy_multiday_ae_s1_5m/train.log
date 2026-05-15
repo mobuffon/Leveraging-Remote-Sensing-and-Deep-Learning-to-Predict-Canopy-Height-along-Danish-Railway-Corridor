@@ -1,0 +1,66 @@
+2026-05-03 18:37:13 INFO ======================================================================
+2026-05-03 18:37:13 INFO Starting run: v2_2_heavy_multiday_ae_s1_5m
+2026-05-03 18:37:13 INFO Architecture: HeavyUNet  variant: ae_s1  gt: 5m
+2026-05-03 18:37:13 INFO Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_multiday_ae_s1_5m
+2026-05-03 18:37:13 INFO PyTorch: 2.10.0  CUDA: False
+2026-05-03 18:37:13 INFO Device: mps
+2026-05-03 18:37:13 INFO Config: epochs=60, batch=8, lr=0.00050, patience=15, depth=4, filters=32, dropout=0.00, s1_multiday=True, mixed_precision=False
+2026-05-03 18:37:13 INFO Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=5m s1_multiday=True
+2026-05-03 18:37:13 INFO   data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_multiday_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+2026-05-03 18:38:18 INFO Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+2026-05-03 18:38:18 INFO   blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+2026-05-03 18:38:18 INFO   blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+2026-05-03 18:38:18 INFO Split: train=4283 val=917 test=900
+2026-05-03 18:38:18 INFO   Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+2026-05-03 18:38:18 INFO   train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+2026-05-03 18:38:18 INFO     val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+2026-05-03 18:38:18 INFO    test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+2026-05-03 18:38:19 INFO Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz
+2026-05-03 18:38:19 INFO   mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+2026-05-03 18:38:19 INFO Datasets: train_items=4283 val_items=917 test_items=900
+2026-05-03 18:38:19 INFO DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+2026-05-03 18:38:19 INFO Model input: in_channels=18  GT grid=200²
+2026-05-03 18:38:20 INFO Model: HeavyUNet  params=49,454,299
+2026-05-03 18:38:20 INFO Initialized weights from /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_heavy_multiday_ae_s1_5m/heavy_unet.pt (v2_2 parent run v2_1_heavy_multiday_ae_s1_5m)
+2026-05-03 18:38:23 INFO HeightBinWeighter: max_ratio=10 (run_id=v2_2_heavy_multiday_ae_s1_5m)
+2026-05-03 18:38:27 INFO Bin weights:
+     0–2    m  n=127,656,985  w=0.29
+     2–5    m  n=12,862,613  w=0.90
+     5–10   m  n=14,118,754  w=0.86
+    10–20   m  n=14,334,344  w=0.85
+    20+    m  n= 2,347,304  w=2.11
+2026-05-03 18:38:27 INFO Starting training: max_epochs=60 early_stop_patience=15 | best checkpoint + early stop by val MAE (GT≥0)
+2026-05-03 18:43:15 INFO epoch   1/60 | train_loss=4.0790 | val MAE=1.0517 RMSE=2.2166 R2=0.7936 MAE_veg=2.8762 | lr=5.00e-04 | 287s
+2026-05-03 18:48:23 INFO epoch   2/60 | train_loss=3.9954 | val MAE=1.2374 RMSE=2.7628 R2=0.6793 MAE_veg=3.8210 | lr=5.00e-04 | 308s
+2026-05-03 18:53:08 INFO epoch   3/60 | train_loss=3.9581 | val MAE=0.9408 RMSE=2.0894 R2=0.8166 MAE_veg=2.9552 | lr=4.99e-04 | 284s
+2026-05-03 18:57:42 INFO epoch   4/60 | train_loss=3.8572 | val MAE=1.0464 RMSE=2.2744 R2=0.7827 MAE_veg=3.0953 | lr=4.97e-04 | 273s
+2026-05-03 19:02:10 INFO epoch   5/60 | train_loss=3.8116 | val MAE=0.9586 RMSE=2.0590 R2=0.8219 MAE_veg=2.8806 | lr=4.95e-04 | 268s
+2026-05-03 19:06:36 INFO epoch   6/60 | train_loss=3.7664 | val MAE=1.0819 RMSE=2.3108 R2=0.7757 MAE_veg=3.1734 | lr=4.92e-04 | 265s
+2026-05-03 19:11:00 INFO epoch   7/60 | train_loss=3.7496 | val MAE=1.1674 RMSE=2.6717 R2=0.7001 MAE_veg=4.0424 | lr=4.88e-04 | 264s
+2026-05-03 19:15:24 INFO epoch   8/60 | train_loss=3.7534 | val MAE=0.9154 RMSE=2.0064 R2=0.8309 MAE_veg=2.7819 | lr=4.84e-04 | 263s
+2026-05-03 19:19:47 INFO epoch   9/60 | train_loss=3.6900 | val MAE=0.9603 RMSE=2.0365 R2=0.8258 MAE_veg=2.7277 | lr=4.79e-04 | 263s
+2026-05-03 19:24:10 INFO epoch  10/60 | train_loss=3.6202 | val MAE=0.9273 RMSE=2.0225 R2=0.8282 MAE_veg=2.7824 | lr=4.73e-04 | 262s
+2026-05-03 19:28:35 INFO epoch  11/60 | train_loss=3.5816 | val MAE=0.9882 RMSE=2.0285 R2=0.8271 MAE_veg=2.7450 | lr=4.67e-04 | 264s
+2026-05-03 19:32:58 INFO epoch  12/60 | train_loss=3.5606 | val MAE=0.9598 RMSE=2.1515 R2=0.8055 MAE_veg=2.9328 | lr=4.60e-04 | 263s
+2026-05-03 19:37:22 INFO epoch  13/60 | train_loss=3.5355 | val MAE=1.0887 RMSE=2.2452 R2=0.7882 MAE_veg=2.9572 | lr=4.53e-04 | 263s
+2026-05-03 19:41:47 INFO epoch  14/60 | train_loss=3.4794 | val MAE=0.9592 RMSE=2.0174 R2=0.8290 MAE_veg=2.7138 | lr=4.45e-04 | 265s
+2026-05-03 19:46:10 INFO epoch  15/60 | train_loss=3.4655 | val MAE=0.9500 RMSE=2.0787 R2=0.8185 MAE_veg=2.7699 | lr=4.36e-04 | 262s
+2026-05-03 19:50:35 INFO epoch  16/60 | train_loss=3.4113 | val MAE=0.9301 RMSE=2.0298 R2=0.8269 MAE_veg=2.8309 | lr=4.28e-04 | 265s
+2026-05-03 19:55:01 INFO epoch  17/60 | train_loss=3.4113 | val MAE=0.9407 RMSE=2.0496 R2=0.8235 MAE_veg=2.8911 | lr=4.18e-04 | 266s
+2026-05-03 19:59:29 INFO epoch  18/60 | train_loss=3.3851 | val MAE=0.9700 RMSE=2.0560 R2=0.8224 MAE_veg=2.6897 | lr=4.08e-04 | 267s
+2026-05-03 20:03:56 INFO epoch  19/60 | train_loss=3.3412 | val MAE=0.9924 RMSE=2.0918 R2=0.8162 MAE_veg=2.7015 | lr=3.98e-04 | 266s
+2026-05-03 20:08:22 INFO epoch  20/60 | train_loss=3.3034 | val MAE=0.9935 RMSE=2.0989 R2=0.8149 MAE_veg=2.7465 | lr=3.87e-04 | 266s
+2026-05-03 20:12:57 INFO epoch  21/60 | train_loss=3.2720 | val MAE=1.1890 RMSE=2.5833 R2=0.7196 MAE_veg=3.4606 | lr=3.76e-04 | 275s
+2026-05-03 20:17:33 INFO epoch  22/60 | train_loss=3.2820 | val MAE=0.9948 RMSE=2.0679 R2=0.8204 MAE_veg=2.6663 | lr=3.65e-04 | 275s
+2026-05-03 20:22:00 INFO epoch  23/60 | train_loss=3.2750 | val MAE=1.0692 RMSE=2.3467 R2=0.7687 MAE_veg=3.0889 | lr=3.53e-04 | 267s
+2026-05-03 20:22:00 INFO Early stop at epoch 23 (patience=15)
+2026-05-03 20:22:00 INFO Training complete in 103.5 min. Picked by mae: mae=0.9154 | at that epoch val_MAE=0.9154 val_MAE_veg=2.7819
+2026-05-03 20:22:00 INFO Evaluating on test set (including + excluding building pixels) ...
+2026-05-03 20:22:50 INFO TEST incl. buildings — all GT≥0: MAE=0.877 RMSE=2.077 R2=0.8295 MAE_veg@GT≥2m=3.156
+2026-05-03 20:22:50 INFO TEST incl. buildings — GT≥1.5m: MAE=3.076 RMSE=4.060 ME=-0.336 n=8,190,320
+2026-05-03 20:22:50 INFO TEST excl. buildings — all GT≥0: MAE=0.854 RMSE=2.049 n=35,512,227
+2026-05-03 20:22:50 INFO TEST excl. buildings — GT≥1.5m: MAE=3.100 n=7,736,433  bins: >5m:3.440 >10m:3.592 >15m:3.598 >20m:4.321 >25m:6.527 >30m:9.938 ...
+2026-05-03 20:22:50 INFO Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_multiday_ae_s1_5m/test_report.json
+2026-05-03 20:22:50 INFO Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_multiday_ae_s1_5m/heavy_unet.pt
+2026-05-03 20:22:51 INFO DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_multiday_ae_s1_5m/DONE
+2026-05-03 20:22:51 INFO Run 'v2_2_heavy_multiday_ae_s1_5m' finished successfully.

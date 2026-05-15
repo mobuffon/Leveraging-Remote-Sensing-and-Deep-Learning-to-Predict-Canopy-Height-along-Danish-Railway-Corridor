@@ -1,0 +1,3 @@
+line,osm_segments_matched,osm_total_length_km,osm_segment_median_m,osm_segment_max_m,manual_gap_fill_km,manual_gap_fill_file
+Vendsysselbanen,89,85.131,237.4,7386.4,0.0,—
+Østjyske Længdebane,736,693.039,275.5,11986.1,2.194,app/data/track_supplements/oestjyske_laengdebane_gap_fill.geojson

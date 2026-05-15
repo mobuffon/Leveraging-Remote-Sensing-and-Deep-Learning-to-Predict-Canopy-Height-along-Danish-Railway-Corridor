@@ -1,0 +1,7 @@
+stormfald_class_gt,stormfald_class_pred,cause,n
+high,low,near_threshold_shift,26
+high,medium,near_threshold_shift,10
+medium,high,near_threshold_shift,2
+medium,low,near_threshold_shift,23
+very_high,low,near_threshold_shift,5
+very_high,medium,near_threshold_shift,1

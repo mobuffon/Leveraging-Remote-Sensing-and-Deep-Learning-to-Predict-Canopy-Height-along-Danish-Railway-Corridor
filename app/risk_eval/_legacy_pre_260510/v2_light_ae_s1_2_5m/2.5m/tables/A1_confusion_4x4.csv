@@ -1,0 +1,5 @@
+,P_low,P_medium,P_high,P_very_high
+GT_low,6460,69,13,3
+GT_medium,82,40,22,5
+GT_high,73,13,33,10
+GT_very_high,17,5,15,100

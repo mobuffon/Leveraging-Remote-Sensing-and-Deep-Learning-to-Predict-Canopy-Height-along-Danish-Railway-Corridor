@@ -1,0 +1,33 @@
+run_id,variant,model_family,gt_suffix,in_channels,s1_multiday,best_val_mae,test_mae,test_rmse,r2,me_bias,mae_veg_ge2m,mae_gt_gt1_5m,mae_gt_gt2m,config_relpath
+run_20260402_170154,ae_s1,LightUNet,,12,,0.7808,0.7989,1.8121,0.8611,0.3326,2.6896,,,models/canopy_height_checkpoints/run_20260402_170154/ae_s1/CONFIG.md
+run_20260402_220625,ae_only,LightUNet,10m,10,,0.9293,0.8366,1.9009,0.8472,0.2611,2.8004,,,models/canopy_height_checkpoints/run_20260402_220625/ae_only/CONFIG.md
+run_20260402_220625,s2_only,LightUNet,10m,10,,1.5047,2.0060,4.1923,0.2567,1.5994,5.7748,,,models/canopy_height_checkpoints/run_20260402_220625/s2_only/CONFIG.md
+run_20260402_221020,ae_only,LightUNet,10m,10,,0.9293,0.8366,1.9009,0.8472,0.2611,2.8004,,,models/canopy_height_checkpoints/run_20260402_221020/ae_only/CONFIG.md
+run_20260402_221020,s2_only,LightUNet,10m,10,,1.5047,2.0060,4.1923,0.2567,1.5994,5.7748,,,models/canopy_height_checkpoints/run_20260402_221020/s2_only/CONFIG.md
+run_20260403_103707,ae_s1,HeavyUNet,10m,12,,0.7661,0.7356,1.6901,0.8829,0.1783,2.4950,,,models/canopy_height_checkpoints/run_20260403_103707/ae_s1/CONFIG.md
+run_20260403_122453,ae_only,LightUNet,5m,10,,0.9475,1.0736,2.5524,0.7425,0.6079,3.7795,,,models/canopy_height_checkpoints/run_20260403_122453/ae_only/CONFIG.md
+run_20260403_135417,ae_s1,LightUNet,5m,12,,1.0201,0.9223,2.1141,0.8234,0.1744,3.1229,,,models/canopy_height_checkpoints/run_20260403_135417/ae_s1/CONFIG.md
+run_20260403_135417,ae_s2,LightUNet,5m,20,,0.9153,1.0444,2.5585,0.7413,0.4502,3.8548,,,models/canopy_height_checkpoints/run_20260403_135417/ae_s2/CONFIG.md
+run_20260403_135417,s1_s2,LightUNet,5m,12,,1.2844,1.3234,2.8288,0.6838,0.1539,4.1379,,,models/canopy_height_checkpoints/run_20260403_135417/s1_s2/CONFIG.md
+run_20260403_160334,ae_only,HeavyUNet,10m,10,,0.6925,0.7406,1.7262,0.8740,0.2598,2.5502,,,models/canopy_height_checkpoints/run_20260403_160334/ae_only/CONFIG.md
+run_20260403_160334,ae_s1,HeavyUNet,10m,12,,0.7066,0.7194,1.6925,0.8789,0.1585,2.5473,,,models/canopy_height_checkpoints/run_20260403_160334/ae_s1/CONFIG.md
+run_20260403_160334,ae_s1_s2,HeavyUNet,10m,22,,0.6303,0.8997,2.2033,0.7947,0.5160,3.2857,,,models/canopy_height_checkpoints/run_20260403_160334/ae_s1_s2/CONFIG.md
+run_20260403_160334,ae_s2,HeavyUNet,10m,20,,0.6130,0.9900,2.3740,0.7617,0.7016,3.5526,,,models/canopy_height_checkpoints/run_20260403_160334/ae_s2/CONFIG.md
+run_20260403_160334,s1_s2,HeavyUNet,10m,12,,0.9444,1.3308,2.9151,0.6406,0.8325,4.1217,,,models/canopy_height_checkpoints/run_20260403_160334/s1_s2/CONFIG.md
+run_20260403_160334,s2_only,HeavyUNet,10m,10,,1.1738,1.4306,2.9906,0.6218,0.9041,4.2382,,,models/canopy_height_checkpoints/run_20260403_160334/s2_only/CONFIG.md
+run_20260404_105641,ae_s1,HeavyUNet,5m,12,,0.9684,0.9044,2.0486,0.8341,0.1017,3.0177,,,models/canopy_height_checkpoints/run_20260404_105641/ae_s1/CONFIG.md
+run_20260404_105641,ae_s2,HeavyUNet,5m,20,,0.8006,1.1726,2.7846,0.6936,0.8039,4.1372,,,models/canopy_height_checkpoints/run_20260404_105641/ae_s2/CONFIG.md
+run_20260404_111007,ae_s1,HeavyUNet,5m,12,,0.9684,0.9044,2.0486,0.8341,0.1017,3.0177,,,models/canopy_height_checkpoints/run_20260404_111007/ae_s1/CONFIG.md
+run_20260404_111007,ae_s1_s2,HeavyUNet,5m,22,,0.8260,0.8522,2.0149,0.8396,0.0558,3.0841,,,models/canopy_height_checkpoints/run_20260404_111007/ae_s1_s2/CONFIG.md
+run_20260404_111007,ae_s2,HeavyUNet,5m,20,,0.8006,1.1726,2.7846,0.6936,0.8039,4.1372,,,models/canopy_height_checkpoints/run_20260404_111007/ae_s2/CONFIG.md
+run_20260404_135456,ae_s1,HeavyUNet,2_5m,12,,1.0977,1.0203,2.3652,0.7894,0.3576,3.2720,,,models/canopy_height_checkpoints/run_20260404_135456/ae_s1/CONFIG.md
+run_20260404_135456,ae_s1_s2,HeavyUNet,2_5m,22,,1.0629,1.1301,2.7459,0.7161,0.5325,3.8751,,,models/canopy_height_checkpoints/run_20260404_135456/ae_s1_s2/CONFIG.md
+run_20260404_135456,ae_s2,HeavyUNet,2_5m,20,,0.9964,1.0656,2.5263,0.7597,0.4884,3.4988,,,models/canopy_height_checkpoints/run_20260404_135456/ae_s2/CONFIG.md
+run_20260409_195310,ae_s1,LightUNet,10m,18,yes,0.7961,0.7720,1.7986,0.8632,-0.1115,2.7351,,,models/canopy_height_checkpoints/run_20260409_195310/ae_s1/CONFIG.md
+run_20260409_203133,ae_s1,LightUNet,5m,18,yes,1.0222,1.1795,2.7934,0.6916,0.6941,4.2421,,,models/canopy_height_checkpoints/run_20260409_203133/ae_s1/CONFIG.md
+run_20260410_065621,ae_s1,LightUNet,5m,18,yes,1.0222,1.1795,2.7934,0.6916,0.6941,4.2421,,,models/canopy_height_checkpoints/run_20260410_065621/ae_s1/CONFIG.md
+run_20260410_080635,ae_s1,LightUNet,5m,18,yes,0.9482,0.9684,2.2877,0.7932,0.1816,3.4496,,,models/canopy_height_checkpoints/run_20260410_080635/ae_s1/CONFIG.md
+run_20260417_073402,s2_only,HeavyUNet,10m,10,,1.0767,1.5701,3.5615,0.4636,1.0230,5.1921,,,models/canopy_height_checkpoints/run_20260417_073402/s2_only/CONFIG.md
+swin_multimodal_ae_s1_10m_20260416_212959,(single run),SwinMultiModal,10m,21,,0.6714,0.7870,1.7400,0.8911,-0.0617,2.3845,2.2793,2.3845,models/canopy_height_checkpoints/swin_multimodal_ae_s1_10m_20260416_212959/CONFIG.md
+swin_multimodal_ae_s1_5m_20260416_203348,(single run),SwinMultiModal,5m,21,,0.7038,0.7855,1.8385,0.8868,-0.0548,2.6104,2.5413,2.6104,models/canopy_height_checkpoints/swin_multimodal_ae_s1_5m_20260416_203348/CONFIG.md
+swin_multimodal_ae_s1_2_5m_20260417_190158,(single run),SwinMultiModal,2_5m,21,,0.8236,0.9127,2.2114,0.8447,-0.0545,3.0656,3.0142,3.0656,models/canopy_height_checkpoints/swin_multimodal_ae_s1_2_5m_20260417_190158/CONFIG.md

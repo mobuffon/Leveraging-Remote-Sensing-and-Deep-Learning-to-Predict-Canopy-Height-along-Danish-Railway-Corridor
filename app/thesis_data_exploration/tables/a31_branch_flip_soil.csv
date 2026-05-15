@@ -1,0 +1,10 @@
+model,subset,mikkelsen_class,label,n_cells,share_pct
+v2_heavy_ae_s1_10m,flip_into_b2_via_predicted,3,Podzol,280,55.118
+v2_heavy_ae_s1_10m,flip_into_b2_via_predicted,1,Brown earth,211,41.535
+v2_heavy_ae_s1_10m,flip_into_b2_via_predicted,6,Peaty gley,17,3.346
+v2_1_heavy_multiday_ae_s1_10m,flip_into_b2_via_predicted,3,Podzol,275,55.444
+v2_1_heavy_multiday_ae_s1_10m,flip_into_b2_via_predicted,1,Brown earth,209,42.137
+v2_1_heavy_multiday_ae_s1_10m,flip_into_b2_via_predicted,6,Peaty gley,12,2.419
+v2_light_ae_s1_10m_nomask,flip_into_b2_via_predicted,3,Podzol,276,54.871
+v2_light_ae_s1_10m_nomask,flip_into_b2_via_predicted,1,Brown earth,210,41.75
+v2_light_ae_s1_10m_nomask,flip_into_b2_via_predicted,6,Peaty gley,17,3.38

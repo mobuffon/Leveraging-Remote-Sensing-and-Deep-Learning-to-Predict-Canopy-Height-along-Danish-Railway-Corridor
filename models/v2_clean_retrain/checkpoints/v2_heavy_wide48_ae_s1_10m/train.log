@@ -1,0 +1,59 @@
+2026-04-26 12:58:29 INFO ======================================================================
+2026-04-26 12:58:29 INFO Starting run: v2_heavy_wide48_ae_s1_10m
+2026-04-26 12:58:29 INFO Architecture: HeavyUNet  variant: ae_s1  gt: 10m
+2026-04-26 12:58:29 INFO Output: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_heavy_wide48_ae_s1_10m
+2026-04-26 12:58:29 INFO PyTorch: 2.6.0+cu124  CUDA: True
+2026-04-26 12:58:29 INFO Device: cuda
+2026-04-26 12:58:29 INFO Config: epochs=40, batch=8, lr=0.00200, depth=4, filters=48, dropout=0.00, s1_multiday=False, mixed_precision=True
+2026-04-26 12:58:29 INFO Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=10m s1_multiday=False
+2026-04-26 12:58:29 INFO   data paths: s2=/workspace/canopy-height-v2/data/s2_1km s1=/workspace/canopy-height-v2/data/s1_1km gt=/workspace/canopy-height-v2/data/gt_1km ae=/workspace/canopy-height-v2/data/ae_embeddings_10px
+2026-04-26 12:59:10 INFO Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+2026-04-26 12:59:10 INFO   blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+2026-04-26 12:59:10 INFO   blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+2026-04-26 12:59:10 INFO Split: train=4283 val=917 test=900
+2026-04-26 12:59:10 INFO   Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+2026-04-26 12:59:10 INFO   train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+2026-04-26 12:59:10 INFO     val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+2026-04-26 12:59:10 INFO    test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+2026-04-26 12:59:10 INFO Building mask NPZ: 6100 tile keys (OK) path=/workspace/canopy-height-v2/models/v2_clean_retrain/masks/v2_building_mask_10m.npz
+2026-04-26 12:59:10 INFO   mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+2026-04-26 12:59:10 INFO Datasets: train_items=4283 val_items=917 test_items=900
+2026-04-26 12:59:10 INFO DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+2026-04-26 12:59:10 INFO Model input: in_channels=12  GT grid=100²
+2026-04-26 12:59:11 INFO Model: HeavyUNet  params=111,249,539
+2026-04-26 12:59:12 INFO Bin weights:
+     0–2    m  n=31,290,086  w=0.28
+     2–5    m  n= 3,857,802  w=0.80
+     5–10   m  n= 3,744,823  w=0.81
+    10–20   m  n= 3,459,970  w=0.84
+    20+    m  n=   477,319  w=2.27
+2026-04-26 12:59:12 INFO Starting training: max_epochs=40 early_stop_patience=5 | best checkpoint + early stop by val_mae (mae=GT≥0, mae_veg=GT≥2m)
+2026-04-26 12:59:44 INFO epoch   1/40 | train_loss=5.5677 | val MAE=2.2982 RMSE=5.0141 R2=-0.1482 MAE_veg=8.2834 | lr=2.00e-03 | 31s
+2026-04-26 13:00:13 INFO epoch   2/40 | train_loss=4.1801 | val MAE=1.1646 RMSE=2.5852 R2=0.6948 MAE_veg=3.4402 | lr=2.00e-03 | 29s
+2026-04-26 13:00:42 INFO epoch   3/40 | train_loss=3.5805 | val MAE=0.9987 RMSE=2.0602 R2=0.8062 MAE_veg=2.7288 | lr=1.99e-03 | 28s
+2026-04-26 13:01:09 INFO epoch   4/40 | train_loss=3.4417 | val MAE=1.1770 RMSE=2.6973 R2=0.6677 MAE_veg=4.0290 | lr=1.97e-03 | 27s
+2026-04-26 13:01:39 INFO epoch   5/40 | train_loss=3.1409 | val MAE=1.2580 RMSE=2.8427 R2=0.6309 MAE_veg=3.9474 | lr=1.95e-03 | 30s
+2026-04-26 13:02:06 INFO epoch   6/40 | train_loss=2.9894 | val MAE=0.8502 RMSE=1.8170 R2=0.8492 MAE_veg=2.4997 | lr=1.92e-03 | 27s
+2026-04-26 13:02:37 INFO epoch   7/40 | train_loss=2.8710 | val MAE=1.5323 RMSE=3.3273 R2=0.4944 MAE_veg=5.0284 | lr=1.89e-03 | 30s
+2026-04-26 13:03:03 INFO epoch   8/40 | train_loss=2.8613 | val MAE=1.2114 RMSE=2.6496 R2=0.6794 MAE_veg=3.8960 | lr=1.85e-03 | 25s
+2026-04-26 13:03:31 INFO epoch   9/40 | train_loss=2.6931 | val MAE=0.9700 RMSE=2.3248 R2=0.7532 MAE_veg=3.2571 | lr=1.81e-03 | 28s
+2026-04-26 13:03:59 INFO epoch  10/40 | train_loss=2.6617 | val MAE=0.9506 RMSE=1.8283 R2=0.8473 MAE_veg=2.3712 | lr=1.76e-03 | 28s
+2026-04-26 13:04:26 INFO epoch  11/40 | train_loss=2.6610 | val MAE=0.7841 RMSE=1.7368 R2=0.8622 MAE_veg=2.4694 | lr=1.71e-03 | 26s
+2026-04-26 13:04:55 INFO epoch  12/40 | train_loss=2.5695 | val MAE=0.9884 RMSE=2.0295 R2=0.8119 MAE_veg=2.6379 | lr=1.65e-03 | 29s
+2026-04-26 13:05:20 INFO epoch  13/40 | train_loss=2.5678 | val MAE=0.9114 RMSE=2.0563 R2=0.8069 MAE_veg=3.0445 | lr=1.59e-03 | 25s
+2026-04-26 13:05:47 INFO epoch  14/40 | train_loss=2.4290 | val MAE=1.0660 RMSE=2.4619 R2=0.7232 MAE_veg=3.4967 | lr=1.53e-03 | 26s
+2026-04-26 13:06:16 INFO epoch  15/40 | train_loss=2.4138 | val MAE=1.1936 RMSE=2.6266 R2=0.6849 MAE_veg=3.7185 | lr=1.46e-03 | 29s
+2026-04-26 13:06:43 INFO epoch  16/40 | train_loss=2.4217 | val MAE=1.0281 RMSE=2.2532 R2=0.7681 MAE_veg=3.0915 | lr=1.39e-03 | 26s
+2026-04-26 13:06:43 INFO Early stop at epoch 16 (patience=5)
+2026-04-26 13:06:43 INFO Training complete in 7.5 min. Picked by mae: score=0.7841 | at that epoch val_MAE=0.7841 val_MAE_veg=2.4694
+2026-04-26 13:06:43 INFO Evaluating on test set (including + excluding building pixels) ...
+2026-04-26 13:06:52 INFO TEST incl. buildings — all GT≥0: MAE=0.743 RMSE=1.762 R2=0.8687 MAE_veg@GT≥2m=2.808
+2026-04-26 13:06:52 INFO TEST incl. buildings — GT≥1.5m: MAE=2.680 RMSE=3.495 ME=-0.572 n=2,198,352
+2026-04-26 13:06:52 INFO TEST excl. buildings — all GT≥0: MAE=0.720 RMSE=1.727 n=8,878,003
+2026-04-26 13:06:52 INFO TEST excl. buildings — GT≥1.5m: MAE=2.683 n=2,087,784  bins: >5m:3.175 >10m:3.227 >15m:3.014 >20m:3.471 >25m:5.680 >30m:9.673 ...
+2026-04-26 13:06:52 INFO Wrote /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_heavy_wide48_ae_s1_10m/test_report.json
+2026-04-26 13:06:53 INFO Checkpoint saved: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_heavy_wide48_ae_s1_10m/heavy_unet.pt
+2026-04-26 13:06:53 INFO DONE file written: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_heavy_wide48_ae_s1_10m/DONE
+2026-04-26 13:06:53 INFO Uploading to S3 bucket: canopy-height-dat
+2026-04-26 13:06:59 INFO S3 upload complete.
+2026-04-26 13:06:59 INFO Run 'v2_heavy_wide48_ae_s1_10m' finished successfully.

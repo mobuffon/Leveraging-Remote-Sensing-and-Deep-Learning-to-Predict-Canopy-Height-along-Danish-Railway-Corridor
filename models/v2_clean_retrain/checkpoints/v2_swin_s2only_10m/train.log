@@ -1,0 +1,43 @@
+2026-04-26 13:20:19 INFO ======================================================================
+2026-04-26 13:20:19 INFO Starting Swin run: v2_swin_s2only_10m
+2026-04-26 13:20:19 INFO variant: s2_only  gt: 10m
+2026-04-26 13:20:19 INFO Device: cuda
+2026-04-26 13:20:19 INFO Discovering mosaic data: gt_suffix=10m
+2026-04-26 13:22:32 INFO Split: train 42 bl/664 tiles | val 9 bl/144 tiles | test 10 bl/160 tiles
+2026-04-26 13:22:32 INFO Channels: n_s2=9, n_aux=0, total=9
+2026-04-26 13:22:32 INFO Loading frozen Satlas Swin-B encoder ...
+2026-04-26 13:22:38 INFO Encoder frozen. Params: 87,943,136
+2026-04-26 13:22:39 INFO Trainable params: 15,317,665
+2026-04-26 13:22:39 INFO Training 40 epochs, patience=5, batch=2
+2026-04-26 13:27:01 INFO ep   1/40 | loss=1.8533 | val MAE=1.341 RMSE=3.569 | lr=1.00e-03 | no_improve 0/5 | 262s
+2026-04-26 13:31:07 INFO ep   2/40 | loss=1.5925 | val MAE=1.162 RMSE=2.906 | lr=9.98e-04 | no_improve 0/5 | 246s
+2026-04-26 13:35:16 INFO ep   3/40 | loss=1.5092 | val MAE=1.098 RMSE=2.918 | lr=9.94e-04 | no_improve 0/5 | 249s
+2026-04-26 13:39:16 INFO ep   4/40 | loss=1.4150 | val MAE=1.067 RMSE=2.818 | lr=9.86e-04 | no_improve 0/5 | 241s
+2026-04-26 13:43:27 INFO ep   5/40 | loss=1.3746 | val MAE=1.043 RMSE=2.729 | lr=9.76e-04 | no_improve 0/5 | 250s
+2026-04-26 13:47:32 INFO ep   6/40 | loss=1.3333 | val MAE=1.049 RMSE=2.647 | lr=9.62e-04 | no_improve 0/5 | 245s
+2026-04-26 13:51:31 INFO ep   7/40 | loss=1.3052 | val MAE=1.027 RMSE=2.683 | lr=9.46e-04 | no_improve 1/5 | 239s
+2026-04-26 13:55:42 INFO ep   8/40 | loss=1.2747 | val MAE=1.112 RMSE=2.958 | lr=9.27e-04 | no_improve 0/5 | 251s
+2026-04-26 13:59:49 INFO ep   9/40 | loss=1.2467 | val MAE=1.012 RMSE=2.613 | lr=9.05e-04 | no_improve 1/5 | 246s
+2026-04-26 14:04:00 INFO ep  10/40 | loss=1.2235 | val MAE=1.011 RMSE=2.668 | lr=8.81e-04 | no_improve 0/5 | 251s
+2026-04-26 14:08:05 INFO ep  11/40 | loss=1.2170 | val MAE=1.004 RMSE=2.605 | lr=8.55e-04 | no_improve 0/5 | 245s
+2026-04-26 14:12:12 INFO ep  12/40 | loss=1.1862 | val MAE=0.999 RMSE=2.558 | lr=8.26e-04 | no_improve 0/5 | 247s
+2026-04-26 14:16:11 INFO ep  13/40 | loss=1.1687 | val MAE=0.990 RMSE=2.559 | lr=7.96e-04 | no_improve 0/5 | 239s
+2026-04-26 14:20:13 INFO ep  14/40 | loss=1.1517 | val MAE=0.978 RMSE=2.544 | lr=7.64e-04 | no_improve 0/5 | 242s
+2026-04-26 14:24:23 INFO ep  15/40 | loss=1.1429 | val MAE=0.996 RMSE=2.597 | lr=7.30e-04 | no_improve 0/5 | 250s
+2026-04-26 14:28:32 INFO ep  16/40 | loss=1.1310 | val MAE=1.011 RMSE=2.687 | lr=6.94e-04 | no_improve 1/5 | 249s
+2026-04-26 14:32:43 INFO ep  17/40 | loss=1.1141 | val MAE=0.996 RMSE=2.566 | lr=6.58e-04 | no_improve 2/5 | 251s
+2026-04-26 14:36:47 INFO ep  18/40 | loss=1.1103 | val MAE=0.975 RMSE=2.525 | lr=6.21e-04 | no_improve 3/5 | 244s
+2026-04-26 14:40:47 INFO ep  19/40 | loss=1.0891 | val MAE=1.003 RMSE=2.619 | lr=5.82e-04 | no_improve 0/5 | 240s
+2026-04-26 14:44:46 INFO ep  20/40 | loss=1.0794 | val MAE=0.968 RMSE=2.567 | lr=5.44e-04 | no_improve 1/5 | 239s
+2026-04-26 14:48:54 INFO ep  21/40 | loss=1.0596 | val MAE=0.967 RMSE=2.549 | lr=5.05e-04 | no_improve 0/5 | 249s
+2026-04-26 14:52:54 INFO ep  22/40 | loss=1.0515 | val MAE=0.979 RMSE=2.509 | lr=4.66e-04 | no_improve 0/5 | 240s
+2026-04-26 14:56:53 INFO ep  23/40 | loss=1.0498 | val MAE=0.968 RMSE=2.523 | lr=4.28e-04 | no_improve 1/5 | 239s
+2026-04-26 15:00:52 INFO ep  24/40 | loss=1.0369 | val MAE=0.987 RMSE=2.513 | lr=3.89e-04 | no_improve 2/5 | 239s
+2026-04-26 15:04:51 INFO ep  25/40 | loss=1.0183 | val MAE=0.983 RMSE=2.623 | lr=3.52e-04 | no_improve 3/5 | 239s
+2026-04-26 15:08:50 INFO ep  26/40 | loss=1.0194 | val MAE=0.971 RMSE=2.527 | lr=3.16e-04 | no_improve 4/5 | 239s
+2026-04-26 15:08:50 INFO Early stop at epoch 26
+2026-04-26 15:08:50 INFO Training done in 106.2 min. Best val MAE: 0.9671
+2026-04-26 15:08:50 INFO Evaluating on test set ...
+2026-04-26 15:10:46 INFO TEST MAE=1.363 RMSE=2.671 R2=0.7319
+2026-04-26 15:10:46 INFO TEST (GT≥1.5m) MAE=3.218 ME=-1.605 n=2,924,068
+2026-04-26 15:10:46 INFO Checkpoint saved: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_swin_s2only_10m/swin.pt

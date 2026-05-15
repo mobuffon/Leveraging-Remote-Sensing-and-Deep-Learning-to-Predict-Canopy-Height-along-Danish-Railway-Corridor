@@ -1,0 +1,11 @@
+{
+  "n_tiles": 6100,
+  "n_pixels_valid": 244000000,
+  "n_pixels_gtmin": 64410562,
+  "n_pixels_building": 434968,
+  "n_pixels_keep": 63975594,
+  "n_trainval_tiles": 5200,
+  "n_test_tiles": 900,
+  "gt_suffix": "5m",
+  "n_polygons": 211618
+}

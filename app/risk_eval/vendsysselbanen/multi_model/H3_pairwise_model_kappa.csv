@@ -1,0 +1,5 @@
+resolution_m,model_a,model_b,n_both_b2,kappa_quadratic
+5.0,v2_1_heavy_multiday_ae_s1_5m,v2_heavy_ae_s1_5m,0,
+10.0,v2_1_heavy_multiday_ae_s1_10m,v2_heavy_ae_s1_10m,373,0.24697173620457602
+10.0,v2_1_heavy_multiday_ae_s1_10m,v2_light_ae_s1_10m_nomask,785,0.9394456994875751
+10.0,v2_heavy_ae_s1_10m,v2_light_ae_s1_10m_nomask,399,0.17807278553444728

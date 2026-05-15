@@ -1,0 +1,9 @@
+mikkelsen_class,label,n_cells_combined,present_in_lines,explanation
+1,Brown earth,1889,"Vendsysselbanen, Østjyske Længdebane",
+2,BE-ironpan,0,absent (corridor footprint),needs subsurface horizon data GEUS Jordartskort lacks
+3,Podzol,5389,"Vendsysselbanen, Østjyske Længdebane",
+4,Ironpan,0,absent (corridor footprint),needs subsurface horizon data GEUS Jordartskort lacks
+5,BE/Gley intergrade,12,Vendsysselbanen,
+6,Peaty gley,548,"Vendsysselbanen, Østjyske Længdebane",
+7,Calcareous,0,absent (corridor footprint),calcareous codes collapsed to class 1 (closest mineral analogue)
+8,Littoral,0,absent (corridor footprint),littoral codes excluded — corridor does not pass through coastal littoral

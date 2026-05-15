@@ -1,0 +1,148 @@
+% GEUS Jordartskort -> Mikkelsen (2007) soil class crosswalk.
+% Source: src/corridor/soil_atlas.py (GEUS_TO_MIKKELSEN, EXCLUDED_GEUS_CODES).
+% Anchor mappings: ML -> 1 and FT -> 6 from Mikkelsen 2007 Fig. 3.16.
+% Requires: \usepackage{booktabs}
+\begin{table}[ht]
+\centering
+\footnotesize
+\caption{GEUS Jordartskort lithology codes (\texttt{jsym1}) mapped to Mikkelsen (2007)
+soil classes. Anchor mappings (marked *) come directly from Mikkelsen 2007
+Fig.~3.16; the remainder apply standard Danish pedology
+(parent material + drainage $\to$ soil type) to the GEUS vocabulary. Compound
+codes (e.g.\ \texttt{DS-DG}, \texttt{ML-MG}) take the first component as the
+primary surface lithology. Unmapped, non-excluded codes default to class~1
+(most common Danish soil; conservative because Brown earth has the highest
+$C_{\mathrm{reg}}$ in the anchorage lookup, so we under-warn rather than
+over-warn).}
+\label{tab:geus_mikkelsen_crosswalk}
+\begin{tabular}{@{}p{0.20\textwidth} p{0.74\textwidth}@{}}
+\toprule
+\textbf{Mikkelsen class} & \textbf{GEUS codes assigned (lithology)} \\
+\midrule
+
+\textbf{1 — Brown earth}\newline\textit{mineral, well-drained} &
+\texttt{ML}* (clayey till);
+\texttt{MI} (silty till);
+\texttt{MV} (alternating till beds);
+\texttt{KML} (limey clayey till);
+\texttt{KMS} (limey sandy till);
+\texttt{KMG} (limey gravelly till);
+\texttt{DI} (glacial meltwater silt);
+\texttt{DL} (glacial meltwater clay);
+\texttt{TI} (proglacial meltwater silt);
+\texttt{TL} (proglacial meltwater clay);
+\texttt{ZI} (glaciolacustrine silt);
+\texttt{ZL} (glaciolacustrine clay);
+\texttt{ZV} (glaciolacustrine alternating beds);
+\texttt{QG} (interglacial saltwater gravel);
+\texttt{QS} (interglacial saltwater sand);
+\texttt{QL} (interglacial saltwater clay);
+\texttt{YL} (lateglacial saltwater clay);
+\texttt{YS} (lateglacial saltwater sand);
+\texttt{YG} (lateglacial saltwater gravel);
+\texttt{YP} (lateglacial saltwater gyttja, mineralised);
+\texttt{BK} (Danian bryozoan/coral limestone);
+\texttt{K} (chalk and limestone);
+\texttt{SK} (Campanian–Maastrichtian chalk);
+\texttt{ZK} (Danian chalk and flint);
+\texttt{PKV} (Pre-Quaternary, default). \\
+
+\midrule
+
+\textbf{3 — Podzol}\newline\textit{acidic, sandy/gravelly, free-draining} &
+\texttt{MS} (sandy till);
+\texttt{MG} (gravelly till);
+\texttt{DS} (glacial meltwater sand);
+\texttt{DG} (glacial meltwater gravel);
+\texttt{DV} (glacial meltwater alternating sand/gravel);
+\texttt{TS} (proglacial meltwater sand);
+\texttt{TG} (proglacial meltwater gravel);
+\texttt{TV} (proglacial meltwater alternating);
+\texttt{ZG} (glaciolacustrine gravel);
+\texttt{ZS} (glaciolacustrine sand);
+\texttt{ES} (aeolian sand);
+\texttt{EK} (aeolian dune sand);
+\texttt{FS} (freshwater sand);
+\texttt{FG} (freshwater gravel);
+\texttt{S} (generic sand);
+\texttt{G} (generic gravel);
+\texttt{KS} (Miocene quartz sand);
+\texttt{GS} (Oligocene–Pliocene mica sand). \\
+
+\midrule
+
+\textbf{5 — BE/Gley intergrade}\newline\textit{mineral, periodically wet} &
+\texttt{FI} (freshwater silt, alluvial);
+\texttt{FL} (freshwater clay, alluvial);
+\texttt{FV} (freshwater alternating beds);
+\texttt{FHL} (delta clay);
+\texttt{FHS} (delta sand);
+\texttt{FHG} (delta gravel);
+\texttt{HL} (saltwater clay, marine);
+\texttt{HI} (saltwater silt);
+\texttt{HG} (saltwater gravel);
+\texttt{HS} (saltwater sand);
+\texttt{HSG} (saltwater shell gravel);
+\texttt{HV} (saltwater alternating beds, marsh);
+\texttt{GL} (Oligocene–Pliocene mica clay);
+\texttt{GV} (Oligocene–Pliocene alternating layers);
+\texttt{GC} (brown coal, organic-mineral mix);
+\texttt{OL} (Oligocene clay);
+\texttt{PL} (Selandian clay);
+\texttt{PS} (Selandian sand);
+\texttt{RL} (Eocene Røsnæs clay);
+\texttt{LL} (Eocene plastic clay);
+\texttt{SL} (Eocene Søvind marl);
+\texttt{ED} (Eocene diatomite);
+\texttt{EE} (Eocene volcanic ash). \\
+
+\midrule
+
+\textbf{6 — Peaty gley}\newline\textit{organic-rich, waterlogged} &
+\texttt{FT}* (freshwater peat);
+\texttt{FP} (freshwater gyttja, organic lake mud);
+\texttt{FK} (tufa, bog and lake marl);
+\texttt{FJ} (ochre, bog iron);
+\texttt{HT} (saltwater peat, coastal organic);
+\texttt{HP} (saltwater gyttja);
+\texttt{IT} (interglacial freshwater peat). \\
+
+\midrule
+
+\textbf{Excluded}\newline\textit{masked to NaN; not analysed} &
+\texttt{BY} (town);
+\texttt{SØ} (freshwater body);
+\texttt{HAV} (sea);
+\texttt{TA} (technical/artificial construction);
+\texttt{RÅ} (active pit);
+\texttt{LRÅ}, \texttt{LR}, \texttt{LRP} (abandoned pit variants);
+\texttt{LSL} (landslide);
+\texttt{O} (land fill);
+\texttt{X} (bed unknown);
+\texttt{IA} (no access);
+\texttt{WA} (water);
+\texttt{MD} (miscellaneous dump). \\
+
+\midrule
+
+\textbf{2 — BE/ironpan intergrade}\newline\textbf{4 — Ironpan} &
+\textit{Not produced.} Both require subsurface horizon data that the GEUS
+Jordartskort surface map does not capture. \\
+
+\midrule
+
+\textbf{7 — Calcareous soil}\newline\textbf{8 — Littoral soil} &
+\textit{Out of scope.} Class~7 is collapsed into class~1 via the calcareous
+codes \texttt{BK, K, SK, ZK, PKV} (conservative: Brown earth has the highest
+$C_{\mathrm{reg}}$, so calcareous cells under-warn). Class~8 is masked via
+the excluded-codes list — the corridor does not pass through coastal
+littoral environments. \\
+
+\bottomrule
+\end{tabular}
+\par\smallskip
+\raggedright\footnotesize
+\textit{*Anchor mappings from Mikkelsen 2007 Fig.~3.16. Implementation:
+\texttt{GEUS\_TO\_MIKKELSEN} and \texttt{EXCLUDED\_GEUS\_CODES} in
+\texttt{src/corridor/soil\_atlas.py}.}
+\end{table}

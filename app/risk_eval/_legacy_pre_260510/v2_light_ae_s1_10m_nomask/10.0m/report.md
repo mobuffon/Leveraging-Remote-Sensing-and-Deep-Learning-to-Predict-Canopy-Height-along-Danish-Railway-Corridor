@@ -1,0 +1,60 @@
+# Risk-eval — v2_light_ae_s1_10m_nomask @ 10.0 m
+_n_total = 77,515, n_b2_both = 632_
+
+- **A1_n_both_b2** — 632
+- **A1_overall_accuracy** — 0.9588607594936709
+- **A2_f1** — 0.8222222222222222
+- **A2_precision** — 0.9487179487179487
+- **A2_recall** — 0.7254901960784313
+- **A2_specificity** — 0.9965576592082617
+- **A3_f1** — 0.9166666666666666
+- **A3_recall** — 0.8461538461538461
+- **A3_specificity** — 1.0
+- **A4_routing_accuracy** — 0.9818615751789976
+- **A5_n_branch_flip** — 1406
+- **A5_n_flip_gt_b2_pred_b1** — 224
+- **A5_n_flip_pred_b2_gt_b1** — 1182
+- **A5_overall_accuracy** — 0.9815261562278269
+- **B1_kappa_quadratic** — 0.9014191338390017
+- **B2_kappa_linear** — 0.8393764825482887
+- **B3_balanced_accuracy** — 0.6788157650408516
+- **B4_macro_f1** — 0.7235028214910189
+- **B4_weighted_f1** — 0.9552743684970896
+- **B5_kendall** — 0.7865250151688745
+- **B5_spearman** — 0.7948845544900929
+- **C2_bias_risk** — -0.006374156102860984
+- **C2_mae_risk** — 0.015351101183302749
+- **C2_rmse_risk** — 0.06192784066400963
+- **C3_pearson_r** — 0.9348164329234107
+- **C3_r2** — 0.8707420009842542
+- **C6_log10_T_ratio_mae** — 0.08451893604307467
+- **D1_h_bias_all** — 0.563881297887633
+- **D1_h_mae_all** — 1.2506571796329424
+- **D1_h_rmse_all** — 2.317107235768332
+- **D4_cause_share** — {'reach_flip': 0, 'dominant_pathway_flip': 0, 'near_threshold_shift': 26}
+- **D4_n_flips** — 26
+- **D4_pct_flips** — 4.113924050632911
+- **E1_equal_balanced_accuracy** — 0.6788157650408516
+- **E1_equal_kappa_quadratic** — 0.9014191338390017
+- **E2_dist_balanced_accuracy** — 0.6581908464047576
+- **E2_dist_kappa_quadratic** — 0.9266158291918611
+- **E3_reach_only_balanced_accuracy** — 0.6788157650408516
+- **E3_reach_only_kappa_quadratic** — 0.9014191338390017
+- **E3_reach_only_n** — 632
+- **E4_cost_weighted** — skipped: needs Banedanmark FN/FP cost numbers
+- **E5_height_balanced_accuracy** — 0.6756616812057483
+- **E5_height_kappa_quadratic** — 0.9023590120878038
+- **F4_acf_lag1** — 0.09739513717315505
+- **F4_acf_lag10** — -0.027773009293057767
+- **F5_top100_iou** — 0.5384615384615384
+- **F5_top100_recall** — 0.7
+- **G1_roc_auc_at_risk_T18** — 0.96733151091762
+- **G3_threshold_sweep** — [{'shift': -0.05, 'thresholds': [0.09999999999999999, 0.3, 0.5], 'kappa_quadratic': 0.8992064321342741}, {'shift': -0.02, 'thresholds': [0.13, 0.32999999999999996, 0.53], 'kappa_quadratic': 0.9130120606300431}, {'shift': 0.0, 'thresholds': [0.15, 0.35, 0.55], 'kappa_quadratic': 0.9014191338390017}, {'shift': 0.02, 'thresholds': [0.16999999999999998, 0.37, 0.5700000000000001], 'kappa_quadratic': 0.903491804947572}, {'shift': 0.05, 'thresholds': [0.2, 0.39999999999999997, 0.6000000000000001], 'kappa_quadratic': 0.909591280653951}]
+- **G4_kappa_jackknife_ci_hi** — 1.0
+- **G4_kappa_jackknife_ci_lo** — 0.6977436168606559
+- **G4_kappa_jackknife_mean** — 0.901054004013219
+- **G4_kappa_jackknife_point** — 0.9014191338390017
+- **G4_kappa_jackknife_se** — 0.09731159876035379
+- **G4_n_blocks** — 20
+- **G4_n_jackknife_samples** — 20
+- **G5_mcnemar** — deferred to multi-model leaderboard step

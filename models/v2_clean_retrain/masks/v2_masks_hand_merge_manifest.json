@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-04-25T18:50:20Z",
+  "purpose": "Canonical v2_building_mask_*.npz for training (uint8, True=building pixel → GT NaN in train_unet) copied from m_building outputs.",
+  "sources": {
+    "v2_building_mask_10m.npz": "build_20260425_181149/v2_m_building_10m_y2024_gt1.5.npz",
+    "v2_building_mask_5m.npz": "build_20260425_181149/v2_m_building_5m_y2024_gt1.5.npz",
+    "v2_building_mask_2_5m.npz": "build_20260425_2_5m_stream/v2_m_building_2_5m_y2024_gt1.5.npz"
+  },
+  "qa_vs_analysis_artifacts": {
+    "testset_glob": "models/analysis/artifacts/testset_building_mask_{suffix}_y2024_gt1.5.{csv,npz}",
+    "note_m_keep": "Analysis NPZ/CSV are m_keep-style; v2 m_keep test rows and test-tile arrays match 10m and 5m exactly. 2.5m: 57/900 test tiles differ from the older test-only build (centroid per-block stream vs prior pipeline).",
+    "2_5m_test_tiles_mismatch": 57,
+    "2_5m_test_tiles_total": 900
+  }
+}

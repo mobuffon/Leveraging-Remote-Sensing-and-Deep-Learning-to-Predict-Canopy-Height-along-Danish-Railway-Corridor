@@ -1,0 +1,19 @@
+model,resolution_m,subset,n_cells,agree_branch2,flips_pred_into_b2,flips_pred_out_of_b2,flip_share_pct
+v2_heavy_ae_s1_10m,10.0,Combined,140460,820,508,2070,1.8354
+v2_heavy_ae_s1_10m,10.0,Vendsysselbanen,77515,292,107,564,0.8656
+v2_heavy_ae_s1_10m,10.0,Østjyske Længdebane,62945,528,401,1506,3.0296
+v2_1_heavy_multiday_ae_s1_10m,10.0,Combined,140460,1460,1458,1430,2.0561
+v2_1_heavy_multiday_ae_s1_10m,10.0,Vendsysselbanen,77515,441,401,415,1.0527
+v2_1_heavy_multiday_ae_s1_10m,10.0,Østjyske Længdebane,62945,1019,1057,1015,3.2918
+v2_light_ae_s1_10m_nomask,10.0,Combined,140460,1774,2717,1116,2.7289
+v2_light_ae_s1_10m_nomask,10.0,Vendsysselbanen,77515,632,1182,224,1.8138
+v2_light_ae_s1_10m_nomask,10.0,Østjyske Længdebane,62945,1142,1535,892,3.8557
+v2_heavy_ae_s1_5m,5.0,Combined,561805,854,3169,8612,2.097
+v2_heavy_ae_s1_5m,5.0,Vendsysselbanen,310101,0,0,2614,0.843
+v2_heavy_ae_s1_5m,5.0,Østjyske Længdebane,251704,854,3169,5998,3.642
+v2_1_heavy_multiday_ae_s1_5m,5.0,Combined,561805,6684,12597,2782,2.7374
+v2_1_heavy_multiday_ae_s1_5m,5.0,Vendsysselbanen,310101,1725,3758,889,1.4985
+v2_1_heavy_multiday_ae_s1_5m,5.0,Østjyske Længdebane,251704,4959,8839,1893,4.2637
+v2_light_ae_s1_2_5m,2.5,Combined,2247014,22123,28378,16486,1.9966
+v2_light_ae_s1_2_5m,2.5,Vendsysselbanen,1240344,6960,11056,3739,1.1928
+v2_light_ae_s1_2_5m,2.5,Østjyske Længdebane,1006670,15163,17322,12747,2.987

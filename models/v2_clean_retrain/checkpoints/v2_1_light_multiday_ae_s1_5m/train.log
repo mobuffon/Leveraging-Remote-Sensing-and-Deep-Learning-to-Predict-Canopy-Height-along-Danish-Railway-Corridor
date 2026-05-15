@@ -1,0 +1,9 @@
+2026-05-05 15:02:27 INFO ======================================================================
+2026-05-05 15:02:27 INFO Starting run: v2_1_light_multiday_ae_s1_5m
+2026-05-05 15:02:27 INFO Architecture: LightUNet  variant: ae_s1  gt: 5m
+2026-05-05 15:02:27 INFO Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_multiday_ae_s1_5m
+2026-05-05 15:02:27 INFO PyTorch: 2.10.0  CUDA: False
+2026-05-05 15:02:27 INFO Device: mps
+2026-05-05 15:02:27 INFO Config: epochs=40, batch=8, lr=0.00200, patience=5, depth=4, filters=32, dropout=0.00, s1_multiday=True, mixed_precision=False
+2026-05-05 15:02:27 INFO Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=5m s1_multiday=True
+2026-05-05 15:02:27 INFO   data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_multiday_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px

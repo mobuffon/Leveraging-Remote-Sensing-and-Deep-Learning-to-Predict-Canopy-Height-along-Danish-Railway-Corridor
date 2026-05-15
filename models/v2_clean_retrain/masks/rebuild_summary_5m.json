@@ -1,0 +1,9 @@
+{
+  "n_tiles": 6100,
+  "n_bld_pixels": 3260333,
+  "n_gtmin_pixels": 64410562,
+  "n_test_tiles": 900,
+  "n_test_bld_pixels": 453887,
+  "gt_suffix": "5m",
+  "file": "/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz"
+}

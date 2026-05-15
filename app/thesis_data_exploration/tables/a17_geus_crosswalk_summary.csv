@@ -1,0 +1,2 @@
+n_total_gated_cells_combined,n_unmapped_default_class1,unmapped_share_pct,n_calcareous_collapse_into_class1,calcareous_share_pct,n_branch2_cells_excluded_code,n_branch2_cells_no_geus_polygon,note
+7838,0,0.0,0,0.0,506,0,the gated-cell count here counts only Branch-2 cells with a primary GEUS code; n_branch2_cells_no_geus_polygon counts Branch-2 cells where the spatial join returned NaN (point outside any polygon).

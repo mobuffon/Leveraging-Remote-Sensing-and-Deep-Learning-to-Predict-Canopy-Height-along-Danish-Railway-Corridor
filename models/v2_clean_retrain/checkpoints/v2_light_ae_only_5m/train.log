@@ -1,0 +1,52 @@
+2026-04-26 11:00:56 INFO ======================================================================
+2026-04-26 11:00:56 INFO Starting run: v2_light_ae_only_5m
+2026-04-26 11:00:56 INFO Architecture: LightUNet  variant: ae_only  gt: 5m
+2026-04-26 11:00:56 INFO Output: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_light_ae_only_5m
+2026-04-26 11:00:56 INFO PyTorch: 2.6.0+cu124  CUDA: True
+2026-04-26 11:00:56 INFO Device: cuda
+2026-04-26 11:00:56 INFO Config: epochs=40, batch=8, lr=0.00200, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=True
+2026-04-26 11:00:56 INFO Loading tile inventory (build_all_tiles): variant=ae_only gt_suffix=5m s1_multiday=False
+2026-04-26 11:00:56 INFO   data paths: s2=/workspace/canopy-height-v2/data/s2_1km s1=/workspace/canopy-height-v2/data/s1_1km gt=/workspace/canopy-height-v2/data/gt_1km ae=/workspace/canopy-height-v2/data/ae_embeddings_10px
+2026-04-26 11:04:19 INFO Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+2026-04-26 11:04:19 INFO   blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+2026-04-26 11:04:19 INFO   blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+2026-04-26 11:04:19 INFO Split: train=4283 val=917 test=900
+2026-04-26 11:04:19 INFO   Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+2026-04-26 11:04:19 INFO   train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+2026-04-26 11:04:19 INFO     val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+2026-04-26 11:04:19 INFO    test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+2026-04-26 11:04:20 INFO Building mask NPZ: 6100 tile keys (OK) path=/workspace/canopy-height-v2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz
+2026-04-26 11:04:20 INFO   mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+2026-04-26 11:04:20 INFO Datasets: train_items=4283 val_items=917 test_items=900
+2026-04-26 11:04:20 INFO DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+2026-04-26 11:04:20 INFO Model input: in_channels=10  GT grid=200²
+2026-04-26 11:04:20 INFO Model: LightUNet  params=4,901,473
+2026-04-26 11:04:22 INFO Bin weights:
+     0–2    m  n=127,656,985  w=0.29
+     2–5    m  n=12,862,613  w=0.90
+     5–10   m  n=14,118,754  w=0.86
+    10–20   m  n=14,334,344  w=0.85
+    20+    m  n= 2,347,304  w=2.11
+2026-04-26 11:04:22 INFO Starting training: max_epochs=40 early_stop_patience=5 | best checkpoint + early stop by val_mae (mae=GT≥0, mae_veg=GT≥2m)
+2026-04-26 11:04:34 INFO epoch   1/40 | train_loss=8.0289 | val MAE=1.2214 RMSE=2.7869 R2=0.6737 MAE_veg=4.1991 | lr=2.00e-03 | 12s
+2026-04-26 11:04:45 INFO epoch   2/40 | train_loss=5.8570 | val MAE=1.4031 RMSE=2.8133 R2=0.6675 MAE_veg=4.0225 | lr=2.00e-03 | 10s
+2026-04-26 11:04:55 INFO epoch   3/40 | train_loss=5.0519 | val MAE=1.7222 RMSE=3.8659 R2=0.3722 MAE_veg=5.8266 | lr=1.99e-03 | 10s
+2026-04-26 11:05:06 INFO epoch   4/40 | train_loss=4.7962 | val MAE=1.0067 RMSE=2.2423 R2=0.7888 MAE_veg=3.2709 | lr=1.97e-03 | 10s
+2026-04-26 11:05:16 INFO epoch   5/40 | train_loss=4.5904 | val MAE=1.3027 RMSE=3.0944 R2=0.5977 MAE_veg=4.7203 | lr=1.95e-03 | 10s
+2026-04-26 11:05:29 INFO epoch   6/40 | train_loss=4.4094 | val MAE=1.7924 RMSE=3.3704 R2=0.5228 MAE_veg=4.5216 | lr=1.92e-03 | 12s
+2026-04-26 11:05:39 INFO epoch   7/40 | train_loss=4.3528 | val MAE=1.1945 RMSE=2.5137 R2=0.7346 MAE_veg=3.4861 | lr=1.89e-03 | 10s
+2026-04-26 11:05:51 INFO epoch   8/40 | train_loss=4.2760 | val MAE=1.0329 RMSE=2.3157 R2=0.7747 MAE_veg=3.2194 | lr=1.85e-03 | 12s
+2026-04-26 11:06:04 INFO epoch   9/40 | train_loss=4.1275 | val MAE=1.3093 RMSE=2.5393 R2=0.7291 MAE_veg=3.6030 | lr=1.81e-03 | 12s
+2026-04-26 11:06:04 INFO Early stop at epoch 9 (patience=5)
+2026-04-26 11:06:04 INFO Training complete in 1.7 min. Picked by mae: score=1.0067 | at that epoch val_MAE=1.0067 val_MAE_veg=3.2709
+2026-04-26 11:06:04 INFO Evaluating on test set (including + excluding building pixels) ...
+2026-04-26 11:06:15 INFO TEST incl. buildings — all GT≥0: MAE=0.919 RMSE=2.161 R2=0.8155 MAE_veg@GT≥2m=3.372
+2026-04-26 11:06:15 INFO TEST incl. buildings — GT≥1.5m: MAE=3.300 RMSE=4.189 ME=-0.680 n=8,190,320
+2026-04-26 11:06:15 INFO TEST excl. buildings — all GT≥0: MAE=0.890 RMSE=2.131 n=35,512,227
+2026-04-26 11:06:15 INFO TEST excl. buildings — GT≥1.5m: MAE=3.312 n=7,736,433  bins: >5m:3.514 >10m:3.569 >15m:3.935 >20m:5.232 >25m:7.495 >30m:10.553 ...
+2026-04-26 11:06:15 INFO Wrote /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_light_ae_only_5m/test_report.json
+2026-04-26 11:06:15 INFO Checkpoint saved: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_light_ae_only_5m/light_unet.pt
+2026-04-26 11:06:16 INFO DONE file written: /workspace/canopy-height-v2/models/v2_clean_retrain/checkpoints/v2_light_ae_only_5m/DONE
+2026-04-26 11:06:16 INFO Uploading to S3 bucket: canopy-height-dat
+2026-04-26 11:06:19 INFO S3 upload complete.
+2026-04-26 11:06:19 INFO Run 'v2_light_ae_only_5m' finished successfully.

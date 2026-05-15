@@ -1,0 +1,6 @@
+,P_Branch1,P_low,P_medium,P_high,P_very_high
+GT_Branch1,75477,1181,1,0,0
+GT_low,205,593,1,0,2
+GT_medium,4,8,3,2,0
+GT_high,11,0,1,4,3
+GT_very_high,4,0,5,0,10

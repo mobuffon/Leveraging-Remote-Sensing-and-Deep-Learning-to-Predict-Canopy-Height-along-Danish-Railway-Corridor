@@ -1,0 +1,120 @@
+# Local datasets and artifacts (large) — keep out of Git
+# Thesis data bundle (large; fill with scripts/populate_thesis_data.sh)
+/thesis_data/
+
+# OSM Overpass per-block cache (rebuildable; can be 100+ MB)
+models/v2_clean_retrain/masks/osm_block_cache/
+DEPRECATED_data/
+models/pretrained/
+
+
+# Third-party clone (has its own .git) — use submodule or separate repo
+global-canopy-height-model/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+docs/AWS_CREDITS.md
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.cursor/debug*.log
+
+# Models and heavy checkpoints (GitHub max ~100 MB/file)
+# trained_models/
+# models/
+models/canopy_height_checkpoints/**/*.pt
+models/canopy_height_checkpoints/**/*.pth
+models/canopy_height_checkpoints/**/*.ckpt
+models/high_canopy_expert_checkpoints/**/*.pt
+models/high_canopy_expert_checkpoints/**/*.pth
+models/high_canopy_expert_checkpoints/**/*.ckpt
+
+# v2 clean retrain — weight checkpoints and local prediction/viz binaries (S3 or local only)
+models/v2_clean_retrain/checkpoints/**/*.pt
+models/v2_clean_retrain/checkpoints/**/*.pth
+models/v2_clean_retrain/checkpoints/**/*.ckpt
+models/v2_clean_retrain/gt_predicted/**/*.parquet
+models/v2_clean_retrain/gt_predicted/**/*.npz
+
+# Analysis rasters / masks under artifacts (regenerate or sync from object storage)
+models/analysis/artifacts/**/*.npz
+
+# Error-map float arrays (parquet already ignored above)
+predictions_copy/gt_predicted/**/*.npz
+predictions_copy/gt_predicted/_archive_train_test_mirror/
+DEPRECATED/DEPRECATED_predictions_copy/gt_predicted/**/*.npz
+DEPRECATED/DEPRECATED_predictions_copy/gt_predicted/_archive_train_test_mirror/
+DEPRECATED/DEPRECATED_predictions_v2/
+
+# DEPRECATED_FOR_REAL/ — folder slated for deletion; ~26 GB of duplicated
+# DEPRECATED_data + DEPRECATED_predictions content. Local-only, never commit.
+DEPRECATED/DEPRECATED_FOR_REAL/
+
+# Optional: exclude large notebooks with embedded outputs if needed
+# *.ipynb
+
+# Raw DSM/DTM archives (each >100 MB; GitHub file limit — keep local or use object storage)
+predictions_copy/data/raw/**/*.zip
+
+# Archived tree (former top-level predictions/); local-only — do not commit
+old/predictions/
+
+# Do not re-add top-level predictions/ — use predictions_copy/
+/predictions/
+
+# predictions_copy/ and predictions_v2/ — fully excluded (local only)
+predictions_copy/
+predictions_v2/
+
+# app/predictions/ — large consolidated parquets, local only
+app/predictions/
+# baseline snapshots taken before the 2026-05-09 v2 calibration rerun
+app/predictions_baseline_*/
+
+# app/data/ — pipeline inputs and outputs (parquets, GeoTIFFs, large GeoJSONs)
+app/data/
+
+# Pipeline run logs — regenerated on every run, large, redundant with parquet outputs
+pipeline_run_*.log
+pipeline_run.log
+risk_eval_*.log
+
+models/v2_clean_retrain/masks/**/*.npz
+models/v2_clean_retrain/masks/building_wkb_by_block/*.bpart
+models/analysis/artifacts/**/*.geojson
+
+data_loading/download_alphaearth_embeddings_10px.ipynb
+
+# EDA artefacts from canopy_ml_data_eda.py — regenerate with conda run python data_loading/canopy_ml_data_eda.py
+data_loading/eda_output/
+data_loading/eda_smoke/
+data_loading/eda_full_*/
+
+# Heavy download notebooks (large embedded outputs)
+data_loading/download_sentinel1_gee*.ipynb
+
+/notebooks/marimo/__marimo__/
+/app/__marimo__/
+/models/analysis/__marimo__/
+**/__marimo__/*.json
+
+# Optional Swin DataLoader worker override (local ops; one integer per line)
+models/v2_clean_retrain/cloud/swin_override_num_workers
+models/v3_retrain/cloud/swin_override_num_workers
+models/v2_clean_retrain/cloud/swin_extra_args
+models/v3_retrain/cloud/swin_extra_args

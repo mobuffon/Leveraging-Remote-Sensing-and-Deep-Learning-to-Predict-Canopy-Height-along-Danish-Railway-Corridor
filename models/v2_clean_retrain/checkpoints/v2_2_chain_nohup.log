@@ -1,0 +1,696 @@
+Missing parent /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m/light_unet.pt — training v2_1_light_ae_s1_5m first.
+
+Bin stats:   0%|          | 0/4283 [00:00<?, ?it/s]
+Bin stats: 100%|██████████| 4283/4283 [00:00<00:00, 290396.28it/s]
+
+======================================================================
+Starting run: v2_1_light_ae_s1_5m
+Architecture: LightUNet  variant: ae_s1  gt: 5m
+Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m
+PyTorch: 2.10.0  CUDA: False
+Device: mps
+Config: epochs=40, batch=8, lr=0.00200, patience=5, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=False
+Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=5m s1_multiday=False
+  data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+  block 612_68: 100 tiles  (AE y2024)
+  block 612_69: 100 tiles  (AE y2024)
+  block 614_65: 100 tiles  (AE y2024)
+  block 614_66: 100 tiles  (AE y2024)
+  block 614_68: 100 tiles  (AE y2024)
+  block 615_64: 100 tiles  (AE y2024)
+  block 615_65: 100 tiles  (AE y2024)
+  block 615_66: 100 tiles  (AE y2024)
+  block 615_69: 100 tiles  (AE y2024)
+  block 619_51: 100 tiles  (AE y2021)
+  block 619_52: 100 tiles  (AE y2021)
+  block 619_53: 100 tiles  (AE y2021)
+  block 619_54: 100 tiles  (AE y2021)
+  block 619_56: 100 tiles  (AE y2021)
+  block 620_49: 100 tiles  (AE y2021)
+  block 620_50: 100 tiles  (AE y2021)
+  block 620_51: 100 tiles  (AE y2021)
+  block 620_52: 100 tiles  (AE y2021)
+  block 620_53: 100 tiles  (AE y2021)
+  block 620_54: 100 tiles  (AE y2021)
+  block 620_56: 100 tiles  (AE y2021)
+  block 621_49: 100 tiles  (AE y2021)
+  block 621_50: 100 tiles  (AE y2021)
+  block 621_51: 100 tiles  (AE y2021)
+  block 621_52: 100 tiles  (AE y2021)
+  block 621_53: 100 tiles  (AE y2021)
+  block 621_54: 100 tiles  (AE y2021)
+  block 621_55: 100 tiles  (AE y2021)
+  block 621_56: 100 tiles  (AE y2021)
+  block 622_49: 100 tiles  (AE y2021)
+  block 622_50: 100 tiles  (AE y2021)
+  block 622_51: 100 tiles  (AE y2021)
+  block 622_52: 100 tiles  (AE y2021)
+  block 622_53: 100 tiles  (AE y2021)
+  block 622_54: 100 tiles  (AE y2021)
+  block 622_55: 100 tiles  (AE y2021)
+  block 622_56: 100 tiles  (AE y2021)
+  block 623_49: 100 tiles  (AE y2021)
+  block 623_50: 100 tiles  (AE y2021)
+  block 623_51: 100 tiles  (AE y2021)
+  block 623_52: 100 tiles  (AE y2021)
+  block 623_53: 100 tiles  (AE y2021)
+  block 623_54: 100 tiles  (AE y2021)
+  block 623_55: 100 tiles  (AE y2021)
+  block 623_56: 100 tiles  (AE y2021)
+  block 624_49: 100 tiles  (AE y2021)
+  block 624_50: 100 tiles  (AE y2021)
+  block 624_51: 100 tiles  (AE y2021)
+  block 624_52: 100 tiles  (AE y2021)
+  block 624_53: 100 tiles  (AE y2021)
+  block 624_54: 100 tiles  (AE y2021)
+  block 624_55: 100 tiles  (AE y2021)
+  block 624_56: 100 tiles  (AE y2021)
+  block 625_49: 100 tiles  (AE y2021)
+  block 625_50: 100 tiles  (AE y2021)
+  block 625_51: 100 tiles  (AE y2021)
+  block 625_52: 100 tiles  (AE y2021)
+  block 625_53: 100 tiles  (AE y2021)
+  block 625_54: 100 tiles  (AE y2021)
+  block 625_55: 100 tiles  (AE y2021)
+  block 625_56: 100 tiles  (AE y2021)
+Total tiles: 6100  (GT grid 200×200, suffix `_5m`)
+Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+  blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+  blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+Split: train=4283 val=917 test=900
+  Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+  train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+    val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+   test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz
+  mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+Datasets: train_items=4283 val_items=917 test_items=900
+DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+Model input: in_channels=12  GT grid=200²
+Model: LightUNet  params=4,902,049
+HeightBinWeighter: max_ratio=25 (run_id=v2_1_light_ae_s1_5m)
+Bin weights:
+     0–2    m  n=127,656,985  w=0.29
+     2–5    m  n=12,862,613  w=0.90
+     5–10   m  n=14,118,754  w=0.86
+    10–20   m  n=14,334,344  w=0.85
+    20+    m  n= 2,347,304  w=2.11
+Starting training: max_epochs=40 early_stop_patience=5 | best checkpoint + early stop by val_mae (mae=GT≥0, mae_veg=GT≥2m)
+epoch   1/40 | train_loss=7.5805 | val MAE=4.5699 RMSE=7.0181 R2=-1.0691 MAE_veg=10.4958 | lr=2.00e-03 | 120s
+epoch   2/40 | train_loss=5.9652 | val MAE=1.5054 RMSE=3.4667 R2=0.4951 MAE_veg=5.6449 | lr=2.00e-03 | 707s
+epoch   3/40 | train_loss=5.8880 | val MAE=1.0600 RMSE=2.2328 R2=0.7906 MAE_veg=3.1273 | lr=1.99e-03 | 109s
+epoch   4/40 | train_loss=5.2094 | val MAE=1.3427 RMSE=2.5564 R2=0.7255 MAE_veg=3.2345 | lr=1.97e-03 | 101s
+epoch   5/40 | train_loss=4.6338 | val MAE=2.0152 RMSE=3.5368 R2=0.4745 MAE_veg=4.5608 | lr=1.95e-03 | 101s
+epoch   6/40 | train_loss=4.4500 | val MAE=2.4343 RMSE=4.3734 R2=0.1965 MAE_veg=6.0959 | lr=1.92e-03 | 101s
+epoch   7/40 | train_loss=4.2117 | val MAE=1.0963 RMSE=2.4569 R2=0.7464 MAE_veg=3.6522 | lr=1.89e-03 | 103s
+epoch   8/40 | train_loss=4.1796 | val MAE=1.0524 RMSE=2.2182 R2=0.7933 MAE_veg=3.0072 | lr=1.85e-03 | 100s
+epoch   9/40 | train_loss=4.1841 | val MAE=1.0787 RMSE=2.4498 R2=0.7479 MAE_veg=3.7833 | lr=1.81e-03 | 100s
+epoch  10/40 | train_loss=4.0742 | val MAE=1.0869 RMSE=2.3964 R2=0.7588 MAE_veg=3.3883 | lr=1.76e-03 | 100s
+epoch  11/40 | train_loss=3.9840 | val MAE=1.2120 RMSE=2.6514 R2=0.7047 MAE_veg=3.7575 | lr=1.71e-03 | 105s
+epoch  12/40 | train_loss=3.9028 | val MAE=1.5562 RMSE=2.8061 R2=0.6692 MAE_veg=3.4435 | lr=1.65e-03 | 117s
+epoch  13/40 | train_loss=3.8251 | val MAE=1.8383 RMSE=3.6170 R2=0.4504 MAE_veg=5.0353 | lr=1.59e-03 | 123s
+Early stop at epoch 13 (patience=5)
+Training complete in 33.2 min. Picked by mae: score=1.0524 | at that epoch val_MAE=1.0524 val_MAE_veg=3.0072
+Evaluating on test set (including + excluding building pixels) ...
+TEST incl. buildings — all GT≥0: MAE=0.962 RMSE=2.185 R2=0.8114 MAE_veg@GT≥2m=3.243
+TEST incl. buildings — GT≥1.5m: MAE=3.188 RMSE=4.135 ME=-0.176 n=8,190,320
+TEST excl. buildings — all GT≥0: MAE=0.938 RMSE=2.159 n=35,512,227
+TEST excl. buildings — GT≥1.5m: MAE=3.212 n=7,736,433  bins: >5m:3.395 >10m:3.575 >15m:4.235 >20m:6.179 >25m:9.000 >30m:12.580 ...
+Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m/test_report.json
+Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m/light_unet.pt
+DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m/DONE
+Run 'v2_1_light_ae_s1_5m' finished successfully.
+
+Repo: /Users/mobuffon/code/thesis/canopy-heightv2
+Runs: v2_2_light_ae_s1_10m v2_2_heavy_ae_s1_10m v2_2_light_ae_s1_5m v2_2_heavy_ae_s1_5m
+Started: 2026-05-02T16:25:21Z
+========== v2_2_light_ae_s1_10m ==========
+Repo: /Users/mobuffon/code/thesis/canopy-heightv2
+Runs: v2_2_light_ae_s1_10m v2_2_heavy_ae_s1_10m v2_2_light_ae_s1_5m v2_2_heavy_ae_s1_5m
+Started: 2026-05-02T16:31:09Z
+========== v2_2_light_ae_s1_10m ==========
+
+Bin stats:   0%|          | 0/4283 [00:00<?, ?it/s]
+Bin stats: 100%|██████████| 4283/4283 [00:00<00:00, 1122412.00it/s]
+
+======================================================================
+Starting run: v2_2_light_ae_s1_10m
+Architecture: LightUNet  variant: ae_s1  gt: 10m
+Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_10m
+PyTorch: 2.10.0  CUDA: False
+Device: mps
+Config: epochs=40, batch=8, lr=0.00050, patience=10, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=False
+Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=10m s1_multiday=False
+  data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+  block 612_68: 100 tiles  (AE y2024)
+  block 612_69: 100 tiles  (AE y2024)
+  block 614_65: 100 tiles  (AE y2024)
+  block 614_66: 100 tiles  (AE y2024)
+  block 614_68: 100 tiles  (AE y2024)
+  block 615_64: 100 tiles  (AE y2024)
+  block 615_65: 100 tiles  (AE y2024)
+  block 615_66: 100 tiles  (AE y2024)
+  block 615_69: 100 tiles  (AE y2024)
+  block 619_51: 100 tiles  (AE y2021)
+  block 619_52: 100 tiles  (AE y2021)
+  block 619_53: 100 tiles  (AE y2021)
+  block 619_54: 100 tiles  (AE y2021)
+  block 619_56: 100 tiles  (AE y2021)
+  block 620_49: 100 tiles  (AE y2021)
+  block 620_50: 100 tiles  (AE y2021)
+  block 620_51: 100 tiles  (AE y2021)
+  block 620_52: 100 tiles  (AE y2021)
+  block 620_53: 100 tiles  (AE y2021)
+  block 620_54: 100 tiles  (AE y2021)
+  block 620_56: 100 tiles  (AE y2021)
+  block 621_49: 100 tiles  (AE y2021)
+  block 621_50: 100 tiles  (AE y2021)
+  block 621_51: 100 tiles  (AE y2021)
+  block 621_52: 100 tiles  (AE y2021)
+  block 621_53: 100 tiles  (AE y2021)
+  block 621_54: 100 tiles  (AE y2021)
+  block 621_55: 100 tiles  (AE y2021)
+  block 621_56: 100 tiles  (AE y2021)
+  block 622_49: 100 tiles  (AE y2021)
+  block 622_50: 100 tiles  (AE y2021)
+  block 622_51: 100 tiles  (AE y2021)
+  block 622_52: 100 tiles  (AE y2021)
+  block 622_53: 100 tiles  (AE y2021)
+  block 622_54: 100 tiles  (AE y2021)
+  block 622_55: 100 tiles  (AE y2021)
+  block 622_56: 100 tiles  (AE y2021)
+  block 623_49: 100 tiles  (AE y2021)
+  block 623_50: 100 tiles  (AE y2021)
+  block 623_51: 100 tiles  (AE y2021)
+  block 623_52: 100 tiles  (AE y2021)
+  block 623_53: 100 tiles  (AE y2021)
+  block 623_54: 100 tiles  (AE y2021)
+  block 623_55: 100 tiles  (AE y2021)
+  block 623_56: 100 tiles  (AE y2021)
+  block 624_49: 100 tiles  (AE y2021)
+  block 624_50: 100 tiles  (AE y2021)
+  block 624_51: 100 tiles  (AE y2021)
+  block 624_52: 100 tiles  (AE y2021)
+  block 624_53: 100 tiles  (AE y2021)
+  block 624_54: 100 tiles  (AE y2021)
+  block 624_55: 100 tiles  (AE y2021)
+  block 624_56: 100 tiles  (AE y2021)
+  block 625_49: 100 tiles  (AE y2021)
+  block 625_50: 100 tiles  (AE y2021)
+  block 625_51: 100 tiles  (AE y2021)
+  block 625_52: 100 tiles  (AE y2021)
+  block 625_53: 100 tiles  (AE y2021)
+  block 625_54: 100 tiles  (AE y2021)
+  block 625_55: 100 tiles  (AE y2021)
+  block 625_56: 100 tiles  (AE y2021)
+Total tiles: 6100  (GT grid 100×100, suffix `_10m`)
+Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+  blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+  blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+Split: train=4283 val=917 test=900
+  Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+  train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+    val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+   test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_10m.npz
+  mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+Datasets: train_items=4283 val_items=917 test_items=900
+DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+Model input: in_channels=12  GT grid=100²
+Model: LightUNet  params=4,902,049
+Initialized weights from /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_10m/light_unet.pt (v2_2 parent run v2_1_light_ae_s1_10m)
+HeightBinWeighter: max_ratio=25 (run_id=v2_2_light_ae_s1_10m)
+Bin weights:
+     0–2    m  n=31,290,086  w=0.28
+     2–5    m  n= 3,857,802  w=0.80
+     5–10   m  n= 3,744,823  w=0.81
+    10–20   m  n= 3,459,970  w=0.84
+    20+    m  n=   477,319  w=2.27
+Starting training: max_epochs=40 early_stop_patience=10 | best checkpoint + early stop by val loss (masked, training objective)
+epoch   1/40 | train_loss=2.9924 | val_loss=2.5456 | val MAE=0.8181 RMSE=1.7147 R2=0.8657 MAE_veg=2.2444 | lr=5.00e-04 | 34s
+epoch   2/40 | train_loss=2.8780 | val_loss=3.2162 | val MAE=0.7883 RMSE=1.7390 R2=0.8619 MAE_veg=2.3897 | lr=4.99e-04 | 32s
+epoch   3/40 | train_loss=2.8127 | val_loss=2.6003 | val MAE=0.8689 RMSE=1.7148 R2=0.8657 MAE_veg=2.2148 | lr=4.97e-04 | 32s
+epoch   4/40 | train_loss=2.7129 | val_loss=2.4843 | val MAE=0.7813 RMSE=1.6513 R2=0.8755 MAE_veg=2.1880 | lr=4.93e-04 | 32s
+epoch   5/40 | train_loss=2.6709 | val_loss=2.4162 | val MAE=0.7664 RMSE=1.6474 R2=0.8761 MAE_veg=2.1907 | lr=4.88e-04 | 32s
+epoch   6/40 | train_loss=2.7291 | val_loss=3.0723 | val MAE=0.9775 RMSE=1.9887 R2=0.8194 MAE_veg=2.5294 | lr=4.81e-04 | 31s
+epoch   7/40 | train_loss=2.6104 | val_loss=2.4682 | val MAE=0.8062 RMSE=1.6468 R2=0.8762 MAE_veg=2.1472 | lr=4.73e-04 | 32s
+epoch   8/40 | train_loss=2.5847 | val_loss=2.8662 | val MAE=0.8618 RMSE=1.8761 R2=0.8392 MAE_veg=2.4778 | lr=4.64e-04 | 32s
+epoch   9/40 | train_loss=2.5320 | val_loss=2.5789 | val MAE=0.8611 RMSE=1.7448 R2=0.8610 MAE_veg=2.2907 | lr=4.53e-04 | 33s
+epoch  10/40 | train_loss=2.5038 | val_loss=2.5025 | val MAE=0.8179 RMSE=1.6575 R2=0.8745 MAE_veg=2.1934 | lr=4.41e-04 | 32s
+epoch  11/40 | train_loss=2.5305 | val_loss=2.7944 | val MAE=0.7758 RMSE=1.6603 R2=0.8741 MAE_veg=2.2596 | lr=4.28e-04 | 33s
+epoch  12/40 | train_loss=2.4392 | val_loss=2.7333 | val MAE=0.7594 RMSE=1.6350 R2=0.8779 MAE_veg=2.2157 | lr=4.13e-04 | 33s
+epoch  13/40 | train_loss=2.4257 | val_loss=2.8416 | val MAE=0.8978 RMSE=1.8869 R2=0.8374 MAE_veg=2.4770 | lr=3.98e-04 | 33s
+epoch  14/40 | train_loss=2.3635 | val_loss=2.4765 | val MAE=0.7448 RMSE=1.6208 R2=0.8800 MAE_veg=2.2135 | lr=3.82e-04 | 33s
+epoch  15/40 | train_loss=2.3541 | val_loss=2.5715 | val MAE=0.7480 RMSE=1.6046 R2=0.8824 MAE_veg=2.1567 | lr=3.65e-04 | 33s
+Early stop at epoch 15 (patience=10)
+Training complete in 8.2 min. Picked by loss: val_loss=2.4162 | at that epoch val_MAE=0.7664 val_MAE_veg=2.1907
+Evaluating on test set (including + excluding building pixels) ...
+TEST incl. buildings — all GT≥0: MAE=0.814 RMSE=1.913 R2=0.8452 MAE_veg@GT≥2m=2.851
+TEST incl. buildings — GT≥1.5m: MAE=2.733 RMSE=3.693 ME=+1.048 n=2,198,352
+TEST excl. buildings — all GT≥0: MAE=0.800 RMSE=1.897 n=8,878,003
+TEST excl. buildings — GT≥1.5m: MAE=2.774 n=2,087,784  bins: >5m:3.264 >10m:3.222 >15m:2.678 >20m:2.637 >25m:4.312 >30m:7.664 ...
+Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_10m/test_report.json
+Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_10m/light_unet.pt
+DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_10m/DONE
+Run 'v2_2_light_ae_s1_10m' finished successfully.
+
+========== v2_2_heavy_ae_s1_10m ==========
+
+Bin stats:   0%|          | 0/4283 [00:00<?, ?it/s]
+Bin stats: 100%|██████████| 4283/4283 [00:00<00:00, 808251.78it/s]
+
+======================================================================
+Starting run: v2_2_heavy_ae_s1_10m
+Architecture: HeavyUNet  variant: ae_s1  gt: 10m
+Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_10m
+PyTorch: 2.10.0  CUDA: False
+Device: mps
+Config: epochs=40, batch=8, lr=0.00050, patience=10, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=False
+Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=10m s1_multiday=False
+  data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+  block 612_68: 100 tiles  (AE y2024)
+  block 612_69: 100 tiles  (AE y2024)
+  block 614_65: 100 tiles  (AE y2024)
+  block 614_66: 100 tiles  (AE y2024)
+  block 614_68: 100 tiles  (AE y2024)
+  block 615_64: 100 tiles  (AE y2024)
+  block 615_65: 100 tiles  (AE y2024)
+  block 615_66: 100 tiles  (AE y2024)
+  block 615_69: 100 tiles  (AE y2024)
+  block 619_51: 100 tiles  (AE y2021)
+  block 619_52: 100 tiles  (AE y2021)
+  block 619_53: 100 tiles  (AE y2021)
+  block 619_54: 100 tiles  (AE y2021)
+  block 619_56: 100 tiles  (AE y2021)
+  block 620_49: 100 tiles  (AE y2021)
+  block 620_50: 100 tiles  (AE y2021)
+  block 620_51: 100 tiles  (AE y2021)
+  block 620_52: 100 tiles  (AE y2021)
+  block 620_53: 100 tiles  (AE y2021)
+  block 620_54: 100 tiles  (AE y2021)
+  block 620_56: 100 tiles  (AE y2021)
+  block 621_49: 100 tiles  (AE y2021)
+  block 621_50: 100 tiles  (AE y2021)
+  block 621_51: 100 tiles  (AE y2021)
+  block 621_52: 100 tiles  (AE y2021)
+  block 621_53: 100 tiles  (AE y2021)
+  block 621_54: 100 tiles  (AE y2021)
+  block 621_55: 100 tiles  (AE y2021)
+  block 621_56: 100 tiles  (AE y2021)
+  block 622_49: 100 tiles  (AE y2021)
+  block 622_50: 100 tiles  (AE y2021)
+  block 622_51: 100 tiles  (AE y2021)
+  block 622_52: 100 tiles  (AE y2021)
+  block 622_53: 100 tiles  (AE y2021)
+  block 622_54: 100 tiles  (AE y2021)
+  block 622_55: 100 tiles  (AE y2021)
+  block 622_56: 100 tiles  (AE y2021)
+  block 623_49: 100 tiles  (AE y2021)
+  block 623_50: 100 tiles  (AE y2021)
+  block 623_51: 100 tiles  (AE y2021)
+  block 623_52: 100 tiles  (AE y2021)
+  block 623_53: 100 tiles  (AE y2021)
+  block 623_54: 100 tiles  (AE y2021)
+  block 623_55: 100 tiles  (AE y2021)
+  block 623_56: 100 tiles  (AE y2021)
+  block 624_49: 100 tiles  (AE y2021)
+  block 624_50: 100 tiles  (AE y2021)
+  block 624_51: 100 tiles  (AE y2021)
+  block 624_52: 100 tiles  (AE y2021)
+  block 624_53: 100 tiles  (AE y2021)
+  block 624_54: 100 tiles  (AE y2021)
+  block 624_55: 100 tiles  (AE y2021)
+  block 624_56: 100 tiles  (AE y2021)
+  block 625_49: 100 tiles  (AE y2021)
+  block 625_50: 100 tiles  (AE y2021)
+  block 625_51: 100 tiles  (AE y2021)
+  block 625_52: 100 tiles  (AE y2021)
+  block 625_53: 100 tiles  (AE y2021)
+  block 625_54: 100 tiles  (AE y2021)
+  block 625_55: 100 tiles  (AE y2021)
+  block 625_56: 100 tiles  (AE y2021)
+Total tiles: 6100  (GT grid 100×100, suffix `_10m`)
+Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+  blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+  blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+Split: train=4283 val=917 test=900
+  Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+  train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+    val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+   test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_10m.npz
+  mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+Datasets: train_items=4283 val_items=917 test_items=900
+DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+Model input: in_channels=12  GT grid=100²
+Model: HeavyUNet  params=49,452,379
+Initialized weights from /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_heavy_ae_s1_10m/heavy_unet.pt (v2_2 parent run v2_1_heavy_ae_s1_10m)
+HeightBinWeighter: max_ratio=10 (run_id=v2_2_heavy_ae_s1_10m)
+Bin weights:
+     0–2    m  n=31,290,086  w=0.28
+     2–5    m  n= 3,857,802  w=0.80
+     5–10   m  n= 3,744,823  w=0.81
+    10–20   m  n= 3,459,970  w=0.84
+    20+    m  n=   477,319  w=2.27
+Starting training: max_epochs=40 early_stop_patience=10 | best checkpoint + early stop by val loss (masked, training objective)
+epoch   1/40 | train_loss=2.2443 | val_loss=2.4934 | val MAE=0.7706 RMSE=1.6249 R2=0.8794 MAE_veg=2.1537 | lr=5.00e-04 | 93s
+epoch   2/40 | train_loss=2.1986 | val_loss=2.2638 | val MAE=0.7188 RMSE=1.6030 R2=0.8826 MAE_veg=2.1789 | lr=4.99e-04 | 6857s
+epoch   3/40 | train_loss=2.1664 | val_loss=2.2411 | val MAE=0.7335 RMSE=1.6214 R2=0.8799 MAE_veg=2.1624 | lr=4.97e-04 | 93s
+epoch   4/40 | train_loss=2.1503 | val_loss=2.3688 | val MAE=0.7195 RMSE=1.5607 R2=0.8888 MAE_veg=2.1107 | lr=4.93e-04 | 92s
+epoch   5/40 | train_loss=2.1412 | val_loss=2.1800 | val MAE=0.7036 RMSE=1.5422 R2=0.8914 MAE_veg=2.0869 | lr=4.88e-04 | 91s
+epoch   6/40 | train_loss=2.1080 | val_loss=2.4439 | val MAE=0.7895 RMSE=1.7213 R2=0.8647 MAE_veg=2.2829 | lr=4.81e-04 | 90s
+epoch   7/40 | train_loss=2.1041 | val_loss=2.3319 | val MAE=0.7156 RMSE=1.5439 R2=0.8911 MAE_veg=2.0618 | lr=4.73e-04 | 90s
+epoch   8/40 | train_loss=2.1055 | val_loss=2.4237 | val MAE=0.8292 RMSE=1.7245 R2=0.8642 MAE_veg=2.2898 | lr=4.64e-04 | 90s
+epoch   9/40 | train_loss=2.0510 | val_loss=2.7057 | val MAE=0.7166 RMSE=1.6042 R2=0.8825 MAE_veg=2.1947 | lr=4.53e-04 | 87s
+epoch  10/40 | train_loss=2.0292 | val_loss=2.2718 | val MAE=0.7842 RMSE=1.6591 R2=0.8743 MAE_veg=2.1834 | lr=4.41e-04 | 4766s
+epoch  11/40 | train_loss=2.0397 | val_loss=2.3558 | val MAE=0.7881 RMSE=1.6880 R2=0.8699 MAE_veg=2.2278 | lr=4.28e-04 | 92s
+epoch  12/40 | train_loss=2.0138 | val_loss=2.3165 | val MAE=0.6990 RMSE=1.5294 R2=0.8932 MAE_veg=2.0824 | lr=4.13e-04 | 93s
+epoch  13/40 | train_loss=1.9860 | val_loss=2.2904 | val MAE=0.7640 RMSE=1.6625 R2=0.8738 MAE_veg=2.1972 | lr=3.98e-04 | 92s
+epoch  14/40 | train_loss=1.9682 | val_loss=2.9009 | val MAE=0.8964 RMSE=1.9202 R2=0.8316 MAE_veg=2.4893 | lr=3.82e-04 | 92s
+epoch  15/40 | train_loss=1.9570 | val_loss=2.3015 | val MAE=0.7614 RMSE=1.6397 R2=0.8772 MAE_veg=2.2005 | lr=3.65e-04 | 91s
+Early stop at epoch 15 (patience=10)
+Training complete in 213.6 min. Picked by loss: val_loss=2.1800 | at that epoch val_MAE=0.7036 val_MAE_veg=2.0869
+Evaluating on test set (including + excluding building pixels) ...
+TEST incl. buildings — all GT≥0: MAE=0.808 RMSE=1.962 R2=0.8371 MAE_veg@GT≥2m=2.902
+TEST incl. buildings — GT≥1.5m: MAE=2.772 RMSE=3.840 ME=+1.055 n=2,198,352
+TEST excl. buildings — all GT≥0: MAE=0.793 RMSE=1.945 n=8,878,003
+TEST excl. buildings — GT≥1.5m: MAE=2.813 n=2,087,784  bins: >5m:3.421 >10m:3.660 >15m:3.112 >20m:2.296 >25m:2.991 >30m:6.776 ...
+Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_10m/test_report.json
+Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_10m/heavy_unet.pt
+DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_10m/DONE
+Run 'v2_2_heavy_ae_s1_10m' finished successfully.
+
+========== v2_2_light_ae_s1_5m ==========
+
+
+===== RESUME 2026-05-02T21:35:10Z =====
+Repo: /Users/mobuffon/code/thesis/canopy-heightv2
+Runs: v2_2_light_ae_s1_10m v2_2_heavy_ae_s1_10m v2_2_light_ae_s1_5m v2_2_heavy_ae_s1_5m
+Started: 2026-05-02T21:35:10Z
+========== v2_2_light_ae_s1_10m ==========
+[v2_2_light_ae_s1_10m] Already complete (DONE file present). Skipping.
+
+========== v2_2_heavy_ae_s1_10m ==========
+[v2_2_heavy_ae_s1_10m] Already complete (DONE file present). Skipping.
+
+========== v2_2_light_ae_s1_5m ==========
+======================================================================
+Starting run: v2_2_light_ae_s1_5m
+Architecture: LightUNet  variant: ae_s1  gt: 5m
+Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_5m
+PyTorch: 2.10.0  CUDA: False
+Device: mps
+Config: epochs=40, batch=8, lr=0.00050, patience=10, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=False
+Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=5m s1_multiday=False
+  data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+  block 612_68: 100 tiles  (AE y2024)
+  block 612_69: 100 tiles  (AE y2024)
+  block 614_65: 100 tiles  (AE y2024)
+  block 614_66: 100 tiles  (AE y2024)
+  block 614_68: 100 tiles  (AE y2024)
+  block 615_64: 100 tiles  (AE y2024)
+  block 615_65: 100 tiles  (AE y2024)
+  block 615_66: 100 tiles  (AE y2024)
+  block 615_69: 100 tiles  (AE y2024)
+  block 619_51: 100 tiles  (AE y2021)
+  block 619_52: 100 tiles  (AE y2021)
+  block 619_53: 100 tiles  (AE y2021)
+  block 619_54: 100 tiles  (AE y2021)
+  block 619_56: 100 tiles  (AE y2021)
+  block 620_49: 100 tiles  (AE y2021)
+  block 620_50: 100 tiles  (AE y2021)
+  block 620_51: 100 tiles  (AE y2021)
+  block 620_52: 100 tiles  (AE y2021)
+  block 620_53: 100 tiles  (AE y2021)
+  block 620_54: 100 tiles  (AE y2021)
+  block 620_56: 100 tiles  (AE y2021)
+  block 621_49: 100 tiles  (AE y2021)
+  block 621_50: 100 tiles  (AE y2021)
+  block 621_51: 100 tiles  (AE y2021)
+  block 621_52: 100 tiles  (AE y2021)
+  block 621_53: 100 tiles  (AE y2021)
+  block 621_54: 100 tiles  (AE y2021)
+  block 621_55: 100 tiles  (AE y2021)
+  block 621_56: 100 tiles  (AE y2021)
+  block 622_49: 100 tiles  (AE y2021)
+  block 622_50: 100 tiles  (AE y2021)
+  block 622_51: 100 tiles  (AE y2021)
+  block 622_52: 100 tiles  (AE y2021)
+  block 622_53: 100 tiles  (AE y2021)
+  block 622_54: 100 tiles  (AE y2021)
+  block 622_55: 100 tiles  (AE y2021)
+  block 622_56: 100 tiles  (AE y2021)
+  block 623_49: 100 tiles  (AE y2021)
+  block 623_50: 100 tiles  (AE y2021)
+  block 623_51: 100 tiles  (AE y2021)
+  block 623_52: 100 tiles  (AE y2021)
+  block 623_53: 100 tiles  (AE y2021)
+  block 623_54: 100 tiles  (AE y2021)
+  block 623_55: 100 tiles  (AE y2021)
+  block 623_56: 100 tiles  (AE y2021)
+  block 624_49: 100 tiles  (AE y2021)
+  block 624_50: 100 tiles  (AE y2021)
+  block 624_51: 100 tiles  (AE y2021)
+  block 624_52: 100 tiles  (AE y2021)
+  block 624_53: 100 tiles  (AE y2021)
+  block 624_54: 100 tiles  (AE y2021)
+  block 624_55: 100 tiles  (AE y2021)
+  block 624_56: 100 tiles  (AE y2021)
+  block 625_49: 100 tiles  (AE y2021)
+  block 625_50: 100 tiles  (AE y2021)
+  block 625_51: 100 tiles  (AE y2021)
+  block 625_52: 100 tiles  (AE y2021)
+  block 625_53: 100 tiles  (AE y2021)
+  block 625_54: 100 tiles  (AE y2021)
+  block 625_55: 100 tiles  (AE y2021)
+  block 625_56: 100 tiles  (AE y2021)
+Total tiles: 6100  (GT grid 200×200, suffix `_5m`)
+Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+  blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+  blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+Split: train=4283 val=917 test=900
+  Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+  train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+    val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+   test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz
+  mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+Datasets: train_items=4283 val_items=917 test_items=900
+DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+Model input: in_channels=12  GT grid=200²
+Model: LightUNet  params=4,902,049
+Initialized weights from /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_light_ae_s1_5m/light_unet.pt (v2_2 parent run v2_1_light_ae_s1_5m)
+HeightBinWeighter: max_ratio=25 (run_id=v2_2_light_ae_s1_5m)
+Bin weights:
+     0–2    m  n=127,656,985  w=0.29
+     2–5    m  n=12,862,613  w=0.90
+     5–10   m  n=14,118,754  w=0.86
+    10–20   m  n=14,334,344  w=0.85
+    20+    m  n= 2,347,304  w=2.11
+Starting training: max_epochs=40 early_stop_patience=10 | best checkpoint + early stop by val loss (masked, training objective)
+epoch   1/40 | train_loss=3.9012 | val_loss=4.6503 | val MAE=0.9425 RMSE=2.1041 R2=0.8140 MAE_veg=3.0416 | lr=5.00e-04 | 118s
+epoch   2/40 | train_loss=3.8129 | val_loss=3.7223 | val MAE=0.9870 RMSE=2.1139 R2=0.8123 MAE_veg=2.7788 | lr=4.99e-04 | 106s
+epoch   3/40 | train_loss=3.7475 | val_loss=3.7895 | val MAE=0.9313 RMSE=2.0298 R2=0.8269 MAE_veg=2.8067 | lr=4.97e-04 | 106s
+epoch   4/40 | train_loss=3.7432 | val_loss=4.0203 | val MAE=1.0628 RMSE=2.2459 R2=0.7881 MAE_veg=2.9456 | lr=4.93e-04 | 106s
+epoch   5/40 | train_loss=3.7427 | val_loss=3.8228 | val MAE=0.9522 RMSE=2.0263 R2=0.8275 MAE_veg=2.7573 | lr=4.88e-04 | 106s
+epoch   6/40 | train_loss=3.6941 | val_loss=3.6207 | val MAE=0.9475 RMSE=2.0324 R2=0.8265 MAE_veg=2.7389 | lr=4.81e-04 | 106s
+epoch   7/40 | train_loss=3.6706 | val_loss=4.5569 | val MAE=0.9901 RMSE=2.1085 R2=0.8132 MAE_veg=2.9397 | lr=4.73e-04 | 106s
+epoch   8/40 | train_loss=3.6453 | val_loss=4.3437 | val MAE=0.9518 RMSE=2.0592 R2=0.8219 MAE_veg=2.8606 | lr=4.64e-04 | 106s
+epoch   9/40 | train_loss=3.6445 | val_loss=4.1671 | val MAE=0.9482 RMSE=2.0329 R2=0.8264 MAE_veg=2.7930 | lr=4.53e-04 | 106s
+epoch  10/40 | train_loss=3.6159 | val_loss=3.6006 | val MAE=0.9529 RMSE=2.0480 R2=0.8238 MAE_veg=2.7495 | lr=4.41e-04 | 106s
+epoch  11/40 | train_loss=3.6317 | val_loss=3.9118 | val MAE=1.0046 RMSE=2.1972 R2=0.7972 MAE_veg=2.9035 | lr=4.28e-04 | 106s
+epoch  12/40 | train_loss=3.5493 | val_loss=3.5907 | val MAE=0.9780 RMSE=2.0582 R2=0.8220 MAE_veg=2.7170 | lr=4.13e-04 | 106s
+epoch  13/40 | train_loss=3.5718 | val_loss=4.4598 | val MAE=0.9984 RMSE=2.1079 R2=0.8133 MAE_veg=2.9926 | lr=3.98e-04 | 106s
+epoch  14/40 | train_loss=3.5431 | val_loss=4.4201 | val MAE=0.9636 RMSE=2.0879 R2=0.8169 MAE_veg=2.9528 | lr=3.82e-04 | 106s
+epoch  15/40 | train_loss=3.4966 | val_loss=3.8423 | val MAE=0.9302 RMSE=2.0072 R2=0.8307 MAE_veg=2.7738 | lr=3.65e-04 | 106s
+epoch  16/40 | train_loss=3.4777 | val_loss=3.6899 | val MAE=0.9098 RMSE=1.9920 R2=0.8333 MAE_veg=2.7298 | lr=3.47e-04 | 106s
+epoch  17/40 | train_loss=3.4664 | val_loss=4.4637 | val MAE=0.9702 RMSE=2.1269 R2=0.8100 MAE_veg=3.0868 | lr=3.29e-04 | 106s
+epoch  18/40 | train_loss=3.4486 | val_loss=3.7170 | val MAE=0.9239 RMSE=1.9983 R2=0.8322 MAE_veg=2.7590 | lr=3.10e-04 | 106s
+epoch  19/40 | train_loss=3.4163 | val_loss=3.4819 | val MAE=0.9330 RMSE=2.0100 R2=0.8303 MAE_veg=2.6761 | lr=2.91e-04 | 105s
+epoch  20/40 | train_loss=3.4056 | val_loss=3.4351 | val MAE=0.9778 RMSE=2.0276 R2=0.8273 MAE_veg=2.6105 | lr=2.72e-04 | 105s
+epoch  21/40 | train_loss=3.3891 | val_loss=3.9305 | val MAE=0.8973 RMSE=1.9833 R2=0.8348 MAE_veg=2.7716 | lr=2.52e-04 | 106s
+epoch  22/40 | train_loss=3.3857 | val_loss=4.2048 | val MAE=0.9276 RMSE=2.0457 R2=0.8242 MAE_veg=2.9381 | lr=2.33e-04 | 1003s
+epoch  23/40 | train_loss=3.3691 | val_loss=3.4510 | val MAE=0.9178 RMSE=2.0127 R2=0.8298 MAE_veg=2.7103 | lr=2.14e-04 | 1016s
+epoch  24/40 | train_loss=3.3463 | val_loss=3.8697 | val MAE=0.9200 RMSE=1.9855 R2=0.8344 MAE_veg=2.7391 | lr=1.95e-04 | 104s
+epoch  25/40 | train_loss=3.3310 | val_loss=3.4670 | val MAE=0.9735 RMSE=2.0617 R2=0.8214 MAE_veg=2.6708 | lr=1.76e-04 | 1019s
+epoch  26/40 | train_loss=3.3356 | val_loss=3.4719 | val MAE=0.9704 RMSE=2.0425 R2=0.8247 MAE_veg=2.6701 | lr=1.58e-04 | 104s
+epoch  27/40 | train_loss=3.3120 | val_loss=3.4131 | val MAE=0.9062 RMSE=1.9488 R2=0.8404 MAE_veg=2.6287 | lr=1.40e-04 | 1826s
+epoch  28/40 | train_loss=3.2961 | val_loss=3.4249 | val MAE=0.9085 RMSE=1.9518 R2=0.8400 MAE_veg=2.6278 | lr=1.23e-04 | 104s
+epoch  29/40 | train_loss=3.3000 | val_loss=3.3955 | val MAE=0.9097 RMSE=1.9590 R2=0.8388 MAE_veg=2.6425 | lr=1.07e-04 | 707s
+epoch  30/40 | train_loss=3.2922 | val_loss=3.3878 | val MAE=0.9182 RMSE=1.9635 R2=0.8380 MAE_veg=2.6258 | lr=9.18e-05 | 1121s
+epoch  31/40 | train_loss=3.2717 | val_loss=3.3869 | val MAE=0.9027 RMSE=1.9510 R2=0.8401 MAE_veg=2.6392 | lr=7.75e-05 | 103s
+epoch  32/40 | train_loss=3.2577 | val_loss=3.3953 | val MAE=0.9067 RMSE=1.9474 R2=0.8407 MAE_veg=2.6155 | lr=6.43e-05 | 1046s
+epoch  33/40 | train_loss=3.2628 | val_loss=3.4667 | val MAE=0.9021 RMSE=1.9512 R2=0.8401 MAE_veg=2.6662 | lr=5.23e-05 | 104s
+epoch  34/40 | train_loss=3.2675 | val_loss=3.3621 | val MAE=0.9253 RMSE=1.9819 R2=0.8350 MAE_veg=2.6234 | lr=4.15e-05 | 1120s
+epoch  35/40 | train_loss=3.2498 | val_loss=3.4074 | val MAE=0.9150 RMSE=1.9526 R2=0.8398 MAE_veg=2.6253 | lr=3.20e-05 | 104s
+epoch  36/40 | train_loss=3.2622 | val_loss=3.4351 | val MAE=0.9095 RMSE=1.9458 R2=0.8410 MAE_veg=2.6248 | lr=2.38e-05 | 105s
+epoch  37/40 | train_loss=3.2293 | val_loss=3.4149 | val MAE=0.9099 RMSE=1.9490 R2=0.8404 MAE_veg=2.6240 | lr=1.71e-05 | 104s
+epoch  38/40 | train_loss=3.2545 | val_loss=3.3819 | val MAE=0.9134 RMSE=1.9533 R2=0.8397 MAE_veg=2.6184 | lr=1.18e-05 | 105s
+epoch  39/40 | train_loss=3.2394 | val_loss=3.3596 | val MAE=0.9108 RMSE=1.9539 R2=0.8396 MAE_veg=2.6129 | lr=8.05e-06 | 105s
+epoch  40/40 | train_loss=3.2478 | val_loss=3.3747 | val MAE=0.9094 RMSE=1.9520 R2=0.8399 MAE_veg=2.6226 | lr=5.76e-06 | 105s
+Training complete in 204.4 min. Picked by loss: val_loss=3.3596 | at that epoch val_MAE=0.9108 val_MAE_veg=2.6129
+Evaluating on test set (including + excluding building pixels) ...
+TEST incl. buildings — all GT≥0: MAE=0.956 RMSE=2.281 R2=0.7944 MAE_veg@GT≥2m=3.363
+TEST incl. buildings — GT≥1.5m: MAE=3.281 RMSE=4.442 ME=+1.173 n=8,190,320
+TEST excl. buildings — all GT≥0: MAE=0.936 RMSE=2.261 n=35,512,227
+TEST excl. buildings — GT≥1.5m: MAE=3.326 n=7,736,433  bins: >5m:3.681 >10m:3.695 >15m:3.136 >20m:2.590 >25m:3.565 >30m:7.284 ...
+Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_5m/test_report.json
+Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_5m/light_unet.pt
+DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_light_ae_s1_5m/DONE
+Run 'v2_2_light_ae_s1_5m' finished successfully.
+
+Bin stats:   0%|          | 0/4283 [00:00<?, ?it/s]
+Bin stats: 100%|██████████| 4283/4283 [00:00<00:00, 593269.62it/s]
+
+
+========== v2_2_heavy_ae_s1_5m ==========
+======================================================================
+Starting run: v2_2_heavy_ae_s1_5m
+Architecture: HeavyUNet  variant: ae_s1  gt: 5m
+Output: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_5m
+PyTorch: 2.10.0  CUDA: False
+Device: mps
+Config: epochs=40, batch=8, lr=0.00050, patience=10, depth=4, filters=32, dropout=0.00, s1_multiday=False, mixed_precision=False
+Loading tile inventory (build_all_tiles): variant=ae_s1 gt_suffix=5m s1_multiday=False
+  data paths: s2=/Users/mobuffon/code/thesis/canopy-heightv2/data/s2_1km s1=/Users/mobuffon/code/thesis/canopy-heightv2/data/s1_1km gt=/Users/mobuffon/code/thesis/canopy-heightv2/data/gt_1km ae=/Users/mobuffon/code/thesis/canopy-heightv2/data/ae_embeddings_10px
+  block 612_68: 100 tiles  (AE y2024)
+  block 612_69: 100 tiles  (AE y2024)
+  block 614_65: 100 tiles  (AE y2024)
+  block 614_66: 100 tiles  (AE y2024)
+  block 614_68: 100 tiles  (AE y2024)
+  block 615_64: 100 tiles  (AE y2024)
+  block 615_65: 100 tiles  (AE y2024)
+  block 615_66: 100 tiles  (AE y2024)
+  block 615_69: 100 tiles  (AE y2024)
+  block 619_51: 100 tiles  (AE y2021)
+  block 619_52: 100 tiles  (AE y2021)
+  block 619_53: 100 tiles  (AE y2021)
+  block 619_54: 100 tiles  (AE y2021)
+  block 619_56: 100 tiles  (AE y2021)
+  block 620_49: 100 tiles  (AE y2021)
+  block 620_50: 100 tiles  (AE y2021)
+  block 620_51: 100 tiles  (AE y2021)
+  block 620_52: 100 tiles  (AE y2021)
+  block 620_53: 100 tiles  (AE y2021)
+  block 620_54: 100 tiles  (AE y2021)
+  block 620_56: 100 tiles  (AE y2021)
+  block 621_49: 100 tiles  (AE y2021)
+  block 621_50: 100 tiles  (AE y2021)
+  block 621_51: 100 tiles  (AE y2021)
+  block 621_52: 100 tiles  (AE y2021)
+  block 621_53: 100 tiles  (AE y2021)
+  block 621_54: 100 tiles  (AE y2021)
+  block 621_55: 100 tiles  (AE y2021)
+  block 621_56: 100 tiles  (AE y2021)
+  block 622_49: 100 tiles  (AE y2021)
+  block 622_50: 100 tiles  (AE y2021)
+  block 622_51: 100 tiles  (AE y2021)
+  block 622_52: 100 tiles  (AE y2021)
+  block 622_53: 100 tiles  (AE y2021)
+  block 622_54: 100 tiles  (AE y2021)
+  block 622_55: 100 tiles  (AE y2021)
+  block 622_56: 100 tiles  (AE y2021)
+  block 623_49: 100 tiles  (AE y2021)
+  block 623_50: 100 tiles  (AE y2021)
+  block 623_51: 100 tiles  (AE y2021)
+  block 623_52: 100 tiles  (AE y2021)
+  block 623_53: 100 tiles  (AE y2021)
+  block 623_54: 100 tiles  (AE y2021)
+  block 623_55: 100 tiles  (AE y2021)
+  block 623_56: 100 tiles  (AE y2021)
+  block 624_49: 100 tiles  (AE y2021)
+  block 624_50: 100 tiles  (AE y2021)
+  block 624_51: 100 tiles  (AE y2021)
+  block 624_52: 100 tiles  (AE y2021)
+  block 624_53: 100 tiles  (AE y2021)
+  block 624_54: 100 tiles  (AE y2021)
+  block 624_55: 100 tiles  (AE y2021)
+  block 624_56: 100 tiles  (AE y2021)
+  block 625_49: 100 tiles  (AE y2021)
+  block 625_50: 100 tiles  (AE y2021)
+  block 625_51: 100 tiles  (AE y2021)
+  block 625_52: 100 tiles  (AE y2021)
+  block 625_53: 100 tiles  (AE y2021)
+  block 625_54: 100 tiles  (AE y2021)
+  block 625_55: 100 tiles  (AE y2021)
+  block 625_56: 100 tiles  (AE y2021)
+Total tiles: 6100  (GT grid 200×200, suffix `_5m`)
+Tiles loaded: 6100 tiles in 61 blocks (embed_year test=2024)
+  blocks (first 6): 612_68, 612_69, 614_65, 614_66, 614_68, 615_64
+  blocks (last 6):  625_51, 625_52, 625_53, 625_54, 625_55, 625_56
+Split: train=4283 val=917 test=900
+  Random tile split: 4,283 train / 917 val (~82% / ~18% of train+val pool)
+  train sample tile_ids: 624_50_3_8, 620_56_9_3, 624_53_5_5 ...
+    val sample tile_ids: 621_51_5_1, 621_50_3_8, 625_55_0_2 ...
+   test sample tile_ids: 612_68_0_0, 612_68_0_1, 612_68_0_2 ...
+Building mask NPZ: 6100 tile keys (OK) path=/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/v2_building_mask_5m.npz
+  mask covers train 4283/4283 val 917/917 test 900/900 tiles (NaN GT on buildings: train only)
+Datasets: train_items=4283 val_items=917 test_items=900
+DataLoader: train_batches/epoch=535 (batch_size=8, drop_last=True) | val_batches=115 | test_batches=113
+Model input: in_channels=12  GT grid=200²
+Model: HeavyUNet  params=49,452,379
+Initialized weights from /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_1_heavy_ae_s1_5m/heavy_unet.pt (v2_2 parent run v2_1_heavy_ae_s1_5m)
+HeightBinWeighter: max_ratio=10 (run_id=v2_2_heavy_ae_s1_5m)
+Bin weights:
+     0–2    m  n=127,656,985  w=0.29
+     2–5    m  n=12,862,613  w=0.90
+     5–10   m  n=14,118,754  w=0.86
+    10–20   m  n=14,334,344  w=0.85
+    20+    m  n= 2,347,304  w=2.11
+Starting training: max_epochs=40 early_stop_patience=10 | best checkpoint + early stop by val loss (masked, training objective)
+epoch   1/40 | train_loss=4.6637 | val_loss=4.7138 | val MAE=0.9937 RMSE=2.2037 R2=0.7960 MAE_veg=3.1713 | lr=5.00e-04 | 258s
+epoch   2/40 | train_loss=4.4881 | val_loss=5.2877 | val MAE=1.1964 RMSE=2.5945 R2=0.7172 MAE_veg=3.4718 | lr=4.99e-04 | 247s
+epoch   3/40 | train_loss=4.3713 | val_loss=8.8043 | val MAE=1.2070 RMSE=2.7411 R2=0.6843 MAE_veg=4.2185 | lr=4.97e-04 | 245s
+epoch   4/40 | train_loss=4.2706 | val_loss=7.5387 | val MAE=1.6179 RMSE=3.2088 R2=0.5674 MAE_veg=4.2521 | lr=4.93e-04 | 247s
+epoch   5/40 | train_loss=4.2278 | val_loss=4.0739 | val MAE=1.1132 RMSE=2.2171 R2=0.7935 MAE_veg=2.8313 | lr=4.88e-04 | 247s
+epoch   6/40 | train_loss=4.0868 | val_loss=3.9677 | val MAE=0.9529 RMSE=2.0975 R2=0.8152 MAE_veg=2.8831 | lr=4.81e-04 | 246s
+epoch   7/40 | train_loss=4.0688 | val_loss=5.1194 | val MAE=1.3349 RMSE=2.6324 R2=0.7089 MAE_veg=3.3633 | lr=4.73e-04 | 249s
+epoch   8/40 | train_loss=4.0269 | val_loss=4.2467 | val MAE=1.0602 RMSE=2.2937 R2=0.7790 MAE_veg=3.0112 | lr=4.64e-04 | 3106s
+epoch   9/40 | train_loss=3.9531 | val_loss=5.5352 | val MAE=1.2308 RMSE=2.6656 R2=0.7015 MAE_veg=3.5269 | lr=4.53e-04 | 1303s
+epoch  10/40 | train_loss=3.9075 | val_loss=3.9043 | val MAE=1.0765 RMSE=2.1434 R2=0.8070 MAE_veg=2.7402 | lr=4.41e-04 | 499s
+epoch  11/40 | train_loss=3.8183 | val_loss=3.9775 | val MAE=0.9772 RMSE=2.1691 R2=0.8023 MAE_veg=2.9187 | lr=4.28e-04 | 469s
+epoch  12/40 | train_loss=3.7326 | val_loss=4.0239 | val MAE=1.0179 RMSE=2.0758 R2=0.8190 MAE_veg=2.7458 | lr=4.13e-04 | 569s
+epoch  13/40 | train_loss=3.6927 | val_loss=3.6922 | val MAE=0.9181 RMSE=2.0033 R2=0.8314 MAE_veg=2.7860 | lr=3.98e-04 | 548s
+epoch  14/40 | train_loss=3.6818 | val_loss=4.0716 | val MAE=1.0574 RMSE=2.2692 R2=0.7837 MAE_veg=2.9680 | lr=3.82e-04 | 250s
+epoch  15/40 | train_loss=3.6236 | val_loss=4.0966 | val MAE=0.9390 RMSE=2.0304 R2=0.8268 MAE_veg=2.7843 | lr=3.65e-04 | 245s
+epoch  16/40 | train_loss=3.6187 | val_loss=6.2959 | val MAE=1.0983 RMSE=2.3752 R2=0.7630 MAE_veg=3.3900 | lr=3.47e-04 | 245s
+epoch  17/40 | train_loss=3.5773 | val_loss=4.4167 | val MAE=1.1103 RMSE=2.3752 R2=0.7630 MAE_veg=3.1344 | lr=3.29e-04 | 246s
+epoch  18/40 | train_loss=3.5211 | val_loss=4.4183 | val MAE=1.0135 RMSE=2.1082 R2=0.8133 MAE_veg=2.9133 | lr=3.10e-04 | 1171s
+epoch  19/40 | train_loss=3.4701 | val_loss=3.5392 | val MAE=0.9404 RMSE=2.0191 R2=0.8287 MAE_veg=2.6746 | lr=2.91e-04 | 1601s
+epoch  20/40 | train_loss=3.4845 | val_loss=3.7644 | val MAE=0.9753 RMSE=2.0043 R2=0.8312 MAE_veg=2.6454 | lr=2.72e-04 | 1285s
+epoch  21/40 | train_loss=3.4116 | val_loss=3.4606 | val MAE=0.9538 RMSE=1.9988 R2=0.8322 MAE_veg=2.6382 | lr=2.52e-04 | 2374s
+epoch  22/40 | train_loss=3.3457 | val_loss=3.7327 | val MAE=0.9800 RMSE=2.1431 R2=0.8071 MAE_veg=2.8469 | lr=2.33e-04 | 1154s
+epoch  23/40 | train_loss=3.3465 | val_loss=3.8121 | val MAE=0.9864 RMSE=2.1713 R2=0.8019 MAE_veg=2.8624 | lr=2.14e-04 | 456s
+epoch  24/40 | train_loss=3.2936 | val_loss=3.3402 | val MAE=0.9093 RMSE=1.9523 R2=0.8399 MAE_veg=2.6144 | lr=1.95e-04 | 472s
+epoch  25/40 | train_loss=3.2742 | val_loss=3.4581 | val MAE=0.9709 RMSE=2.0744 R2=0.8192 MAE_veg=2.6791 | lr=1.76e-04 | 544s
+epoch  26/40 | train_loss=3.2652 | val_loss=3.4920 | val MAE=0.9104 RMSE=1.9447 R2=0.8411 MAE_veg=2.6591 | lr=1.58e-04 | 527s
+epoch  27/40 | train_loss=3.2282 | val_loss=3.3310 | val MAE=0.9314 RMSE=1.9762 R2=0.8359 MAE_veg=2.5983 | lr=1.40e-04 | 580s
+epoch  28/40 | train_loss=3.1892 | val_loss=3.3631 | val MAE=0.9204 RMSE=1.9569 R2=0.8391 MAE_veg=2.5929 | lr=1.23e-04 | 543s
+epoch  29/40 | train_loss=3.1744 | val_loss=3.3756 | val MAE=0.9263 RMSE=1.9593 R2=0.8387 MAE_veg=2.5819 | lr=1.07e-04 | 1491s
+epoch  30/40 | train_loss=3.1481 | val_loss=3.5540 | val MAE=0.9109 RMSE=1.9438 R2=0.8413 MAE_veg=2.6765 | lr=9.18e-05 | 891s
+epoch  31/40 | train_loss=3.1247 | val_loss=3.2740 | val MAE=0.9180 RMSE=1.9550 R2=0.8394 MAE_veg=2.5854 | lr=7.75e-05 | 278s
+epoch  32/40 | train_loss=3.1278 | val_loss=3.2866 | val MAE=0.9013 RMSE=1.9417 R2=0.8416 MAE_veg=2.6016 | lr=6.43e-05 | 260s
+epoch  33/40 | train_loss=3.0831 | val_loss=3.3301 | val MAE=0.9377 RMSE=1.9944 R2=0.8329 MAE_veg=2.6094 | lr=5.23e-05 | 256s
+epoch  34/40 | train_loss=3.0667 | val_loss=3.2865 | val MAE=0.9078 RMSE=1.9452 R2=0.8411 MAE_veg=2.5913 | lr=4.15e-05 | 2918s
+epoch  35/40 | train_loss=3.0506 | val_loss=3.2909 | val MAE=0.9094 RMSE=1.9506 R2=0.8402 MAE_veg=2.5974 | lr=3.20e-05 | 268s
+epoch  36/40 | train_loss=3.0435 | val_loss=3.3216 | val MAE=0.9197 RMSE=1.9629 R2=0.8381 MAE_veg=2.5892 | lr=2.38e-05 | 267s
+epoch  37/40 | train_loss=3.0414 | val_loss=3.2892 | val MAE=0.9142 RMSE=1.9723 R2=0.8366 MAE_veg=2.6066 | lr=1.71e-05 | 268s
+epoch  38/40 | train_loss=3.0438 | val_loss=3.2852 | val MAE=0.9122 RMSE=1.9581 R2=0.8389 MAE_veg=2.5937 | lr=1.18e-05 | 264s
+epoch  39/40 | train_loss=3.0269 | val_loss=3.2958 | val MAE=0.9133 RMSE=1.9649 R2=0.8378 MAE_veg=2.5988 | lr=8.05e-06 | 261s
+epoch  40/40 | train_loss=3.0328 | val_loss=3.3010 | val MAE=0.9049 RMSE=1.9494 R2=0.8404 MAE_veg=2.5931 | lr=5.76e-06 | 260s
+Training complete in 460.5 min. Picked by loss: val_loss=3.2740 | at that epoch val_MAE=0.9180 val_MAE_veg=2.5854
+Evaluating on test set (including + excluding building pixels) ...
+TEST incl. buildings — all GT≥0: MAE=1.034 RMSE=2.492 R2=0.7545 MAE_veg@GT≥2m=3.645
+TEST incl. buildings — GT≥1.5m: MAE=3.561 RMSE=4.854 ME=+1.741 n=8,190,320
+TEST excl. buildings — all GT≥0: MAE=1.015 RMSE=2.478 n=35,512,227
+TEST excl. buildings — GT≥1.5m: MAE=3.622 n=7,736,433  bins: >5m:3.993 >10m:4.059 >15m:3.423 >20m:2.557 >25m:3.034 >30m:6.786 ...
+Wrote /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_5m/test_report.json
+Checkpoint saved: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_5m/heavy_unet.pt
+DONE file written: /Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/checkpoints/v2_2_heavy_ae_s1_5m/DONE
+Run 'v2_2_heavy_ae_s1_5m' finished successfully.
+
+Bin stats:   0%|          | 0/4283 [00:00<?, ?it/s]
+Bin stats: 100%|██████████| 4283/4283 [00:00<00:00, 885677.86it/s]
+
+
+All v2_2 jobs finished OK: 2026-05-03T08:43:57Z

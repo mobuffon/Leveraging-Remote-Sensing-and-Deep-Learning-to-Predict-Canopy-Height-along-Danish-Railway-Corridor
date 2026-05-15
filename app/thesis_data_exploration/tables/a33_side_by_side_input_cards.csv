@@ -1,0 +1,11 @@
+metric,Vendsysselbanen,Østjyske Længdebane
+Total GT points,"153,578","121,260"
+Branch-2 points (h ≥ 15 m),"2,021","4,516"
+Branch-2 share (%),1.316,3.724
+Dominant soil,Podzol (52.9 %),Podzol (74.9 %)
+dist_to_track median (m),49.50,48.03
+dist_to_track p95 (m),94.96,94.80
+weibull_k median,2.448,2.431
+weibull_A_50m median (m/s),7.313,6.505
+GT max h (m),33.66,31.96
+pred max h (m),24.05,22.16

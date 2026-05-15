@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-04-25T18:37:55.148148+00:00",
+  "embed_year": 2024,
+  "gt_min_m": 1.5,
+  "suffixes": [
+    "2_5m"
+  ],
+  "cache": "/Users/mobuffon/code/thesis/canopy-heightv2/models/analysis/artifacts/building_footprints_auto_cache.geojson",
+  "parts_dir": "/Users/mobuffon/code/thesis/canopy-heightv2/models/v2_clean_retrain/masks/building_wkb_by_block",
+  "n_polygon_parts_indexed": 66805,
+  "refetch_parts": false,
+  "by_suffix": {
+    "2_5m": {
+      "n_tiles": 6100,
+      "n_pixels_valid": 976000000,
+      "n_pixels_gtmin": 243933705,
+      "n_pixels_building": 1763767,
+      "n_pixels_keep": 242169938,
+      "n_trainval_tiles": 5200,
+      "n_test_tiles": 900,
+      "suffix": "2_5m"
+    }
+  }
+}

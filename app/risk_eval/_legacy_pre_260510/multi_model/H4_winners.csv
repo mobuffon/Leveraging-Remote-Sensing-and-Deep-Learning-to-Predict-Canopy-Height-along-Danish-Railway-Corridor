@@ -1,0 +1,9 @@
+resolution_m,metric,winner,value
+5.0,B1_kappa_quadratic,v2_1_heavy_multiday_ae_s1_5m,0.8297584610644997
+5.0,B3_balanced_accuracy,v2_1_heavy_multiday_ae_s1_5m,0.7408757908757909
+5.0,C2_rmse_risk,v2_1_heavy_multiday_ae_s1_5m,0.06534388549376181
+5.0,F5_top100_iou,v2_1_heavy_multiday_ae_s1_5m,0.5873015873015873
+10.0,B1_kappa_quadratic,v2_light_ae_s1_10m_nomask,0.9014191338390017
+10.0,B3_balanced_accuracy,v2_light_ae_s1_10m_nomask,0.6788157650408516
+10.0,C2_rmse_risk,v2_light_ae_s1_10m_nomask,0.06192784066400963
+10.0,F5_top100_iou,v2_1_heavy_multiday_ae_s1_10m,0.6949152542372882
